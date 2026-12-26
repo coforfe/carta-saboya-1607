@@ -24,3 +24,7 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 
 **Comprobado:** cada página del PDF trae una fotografía y un rótulo pequeño de la BNE; no hay repetidas.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+### Texto de comparación
+
+`referencia/pg2000_es_quijote.txt`: Cervantes, *Don Quijote*, Project Gutenberg (https://www.gutenberg.org/ebooks/2000). Copiado de un proyecto hermano. Solo se usa para medir si un texto suena a castellano. No va en el repositorio.
