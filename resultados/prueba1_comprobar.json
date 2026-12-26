@@ -1,0 +1,17 @@
+{
+ "fase": "comprobar",
+ "signos": 473,
+ "sin_valor": {},
+ "naturalidad": -1.149,
+ "barajadas_mejor": -1.569,
+ "control_quijote": [
+  -0.933,
+  -0.714
+ ],
+ "letras_en_palabras": 0.323,
+ "barajadas_palabras_mejor": 0.171,
+ "control_palabras": [
+  0.518,
+  0.827
+ ]
+}
