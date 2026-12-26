@@ -1,0 +1,17 @@
+{
+ "fase": "calibrar",
+ "signos": 888,
+ "sin_valor": {},
+ "naturalidad": -1.078,
+ "barajadas_mejor": -1.6,
+ "control_quijote": [
+  -0.919,
+  -0.722
+ ],
+ "letras_en_palabras": 0.41,
+ "barajadas_palabras_mejor": 0.149,
+ "control_palabras": [
+  0.541,
+  0.818
+ ]
+}
