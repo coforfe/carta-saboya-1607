@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1605).
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1605).
 
 > **Estado: la clave está encontrada y probada; el primer folio se lee casi entero, el segundo solo a trozos.** La clave se sacó del primer folio y se comprobó en el segundo, apartado antes. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_saboya_1607.md).
 

@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1605).
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1605).
 
 > **Status: the key has been found and tested; the first folio reads almost in full, the second only in fragments.** The key was drawn from the first folio and tested on the second, set aside beforehand. The work still needs review by an expert. [Here is the reading](lectura_carta_saboya_1607.en.md).
 
