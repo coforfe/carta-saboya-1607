@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y probada; el primer folio se lee casi entero, el segundo solo a trozos.** La clave se sacó del primer folio y se comprobó en el segundo, apartado antes. Falta que la revise una persona experta. [Aquí está la lectura](lectura_carta_saboya_1607.md).
 
-**Ir a:** [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-la-carta-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -33,6 +33,51 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Cuánto se equivocó el cronista** al copiar unos signos que no entendía.
 
 Es un proyecto hermano de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530), del [papel del conde de Nieva de 1536](https://github.com/coforfe/carta-nieva-1536), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Laxenburg de 1632](https://github.com/coforfe/carta-laxenburg-1632), de la [cifra del cardenal de Aragón](https://github.com/coforfe/cartas-aragon-1675) y de las cartas de Londres de [1624](https://github.com/coforfe/carta-londres-1624) y [1687](https://github.com/coforfe/carta-londres-1687).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Sobre el año.** Esta página fecha la carta en 1607, como parece leerse al final de la copia. El contexto que sigue supone que es de 1605, que nos parece más probable (inferido): el encabezado de la misma copia parece decir 1605; la carta habla del «postrer cónclave»; el cardenal Valier murió en mayo de 1606, y Villena dejó la embajada de Roma ese mismo año.
+
+**Por qué se escribió.** En la primavera de 1605 hubo dos cónclaves seguidos. El primero eligió a León XI contra los deseos de España. El nuevo papa enfermó a los pocos días y murió el 27 de abril, un día antes de la fecha de esta carta.
+
+**Qué preocupaba.** Que el siguiente papa fuera otra vez un hombre del partido contrario. El papa pesaba en toda la política europea, y cada corona tenía sus cardenales amigos y sus vetos. El 16 de mayo salió elegido Pablo V.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_(1562-1630).jpg"><img src="docs/img/retratos/1605_carlos_manuel_i.jpg" width="110" alt="Retrato de Carlos Manuel I de Saboya"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya">Carlos Manuel I de Saboya</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_(titel_op_object)_Portretten_van_kardinalen_(serietitel),_RP-P-1909-4591.jpg"><img src="docs/img/retratos/1605_serafino.jpg" width="110" alt="Retrato de Serafino Olivier-Razali"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali">Serafino Olivier-Razali</a></b><br>contrario, según el duque</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg"><img src="docs/img/retratos/1605_agostino_valier.jpg" width="110" alt="Retrato de Agostino Valier, «Verona»"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Agostino_Valier">Agostino Valier, «Verona»</a></b><br>contrario, según el duque</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_(Antwerpen)_-_MPM_V_IV_111_(cropped).jpg"><img src="docs/img/retratos/1605_baronio.jpg" width="110" alt="Retrato de Baronio"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/C%C3%A9sar_Baronio">Baronio</a></b><br>contrario, según el duque</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg"><img src="docs/img/retratos/1605_pietro_aldobrandini.jpg" width="110" alt="Retrato de Pietro Aldobrandini"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pietro_Aldobrandini">Pietro Aldobrandini</a></b><br>jefe de un gran grupo</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos Manuel I](https://es.wikipedia.org/wiki/Carlos_Manuel_I_de_Saboya)**, duque de Saboya, casado con una hermana de Felipe III.
+- *Recibe:* **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
+- *Se menciona a:* los cardenales **[Serafino](https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali)** (en inglés) (Olivier-Razali), **[Verona](https://en.wikipedia.org/wiki/Agostino_Valier)** (en inglés) (Agostino Valier) y **[Baronio](https://es.wikipedia.org/wiki/C%C3%A9sar_Baronio)**, a quienes el duque ve como contrarios; **[Pietro Aldobrandini](https://es.wikipedia.org/wiki/Pietro_Aldobrandini)**, jefe de un gran grupo de cardenales; **[Domenico Ginnasi](https://en.wikipedia.org/wiki/Domenico_Ginnasi)** (en inglés), el que propone; y el **[marqués de Villena](https://es.wikipedia.org/wiki/Juan_Fern%C3%A1ndez_Pacheco_y_Toledo)**, embajador en Roma. *Jusepe* parece ser un nombre en clave del rey.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Carlos Manuel I de Saboya:** Jan Kraeck, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_Kraeck_-_Ritratto_Di_Carlo_Emanuele_I_Di_Savoia_%281562-1630%29.jpg)
+- **Felipe III:** Pedro Antonio Vidal, 1617. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+- **Serafino Olivier-Razali:** grabado, 1644; Rijksmuseum. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_de_Franse_kardinaal_S%C3%A9raphin_Olivier-Razali_Olivarivs_Razalivs_Card._Seraphinvs_%28titel_op_object%29_Portretten_van_kardinalen_%28serietitel%29,_RP-P-1909-4591.jpg)
+- **Agostino Valier, «Verona»:** grabado de Alessandro a Via, hacia 1700. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agostino_Valier_Via.jpg)
+- **Baronio:** anónimo, 1622-1623; Museo Plantin-Moretus. CC0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_kardinaal_Baronius,_onbekend,_schilderij,_Museum_Plantin-Moretus_%28Antwerpen%29_-_MPM_V_IV_111_%28cropped%29.jpg)
+- **Pietro Aldobrandini:** grabado anónimo, antes de 1621. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pietro_Aldobrandini.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice la carta, en español y en inglés
 
@@ -169,3 +214,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
