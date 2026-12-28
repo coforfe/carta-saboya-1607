@@ -139,6 +139,24 @@ Cuentan los dos folios. Los signos son pequeños y parecidos entre sí (el 5, la
 
 ---
 
+### Una segunda copia, hecha a ciegas, confirma la lectura del folio apartado · 28 de diciembre de 2026
+
+![Tira del f. 299v y, debajo, lo que da la clave en el renglón v02 con la primera copia y con la segunda](docs/img/copia_ciega.jpg)
+
+*Arriba, una de las tiras del f. 299v que copió el segundo lector. Abajo, lo que da la clave en el renglón v02 con cada copia. Foto:
+Biblioteca Nacional de España, Mss/1492, CC BY 4.0; recortada y contrastada.*
+
+- **Segunda copia, a ciegas.** Otro lector (una sesión de IA distinta) copió de nuevo los ff. 299r y 299v mirando solo las fotos, sin
+  ver la primera copia ni la clave (`resultados/transcripcion_v2_ciega.txt`). La primera no se toca.
+- **Las dos copias coinciden** en el 91 % de los signos y en el 93 % de las letras que da la clave (`resultados/comparar_copias_v1.txt`).
+  El segundo lector dio nombre propio a formas que la primera copia junta (por ejemplo, la «s con gancho» y el 5): se traducen antes de
+  comparar. Lo que más cambia: q/f, #/t, 4/D y 6/b, signos muy parecidos.
+- **La prueba 1, repetida con la copia a ciegas del folio apartado** (misma medida, tabla y semilla; `analisis/prueba_reserva_ciega.py`):
+  el 42,8 % de las letras cae en palabras del *Quijote* (primera copia, 32,3 %; la mejor de 1.000 tablas barajadas, 19,1 %), y la
+  naturalidad sube de -1,149 a -1,014 (barajadas, -1,515 como mucho). **La lectura del vuelto no dependía de que el copista conociera
+  la clave.**
+- Límite: la traducción de nombres se decidió mirando las dos copias juntas; los dos lectores son sesiones de IA, no personas.
+
 ### Prueba 1 y primera lectura · 26 de diciembre de 2026
 
 ![Un renglón en cifra con su lectura debajo](docs/img/linea.jpg)
@@ -169,8 +187,8 @@ La naturalidad mide cuánto se parecen las secuencias de letras a las del castel
 
 ## Límites
 
-- Una sola transcripción, sin segundo lector. Los signos son pequeños y se parecen.
-- **La comprobación no es a ciegas:** quien copió el folio apartado ya conocía la clave.
+- Dos transcripciones independientes (coinciden en el 91 % de los signos), las dos hechas por sesiones de IA: falta un lector humano. Los signos son pequeños y se parecen.
+- La primera comprobación no fue a ciegas: quien copió el folio apartado ya conocía la clave. Se repitió con una copia hecha a ciegas y sale mejor (42,8 % frente a 32,3 %).
 - Es la copia de un cronista, no el original.
 - La predicción se guardó en el historial antes que el resultado, pero ese historial se hizo en el ordenador del autor.
 
@@ -197,9 +215,11 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/tabla_1607.py resultados/transcripcion_v1_trabajo.txt
 python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/comparar_copias_v1.py .
+python3 -I analisis/prueba_reserva_ciega.py .
 ```
 
-La primera orden compara huellas; la segunda lee el folio de trabajo; la tercera repite la prueba 1 (necesita el *Quijote*); la cuarta coteja la lectura con la clave. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda lee el folio de trabajo; la tercera repite la prueba 1 (necesita el *Quijote*); la cuarta coteja la lectura con la clave. Las dos últimas comparan la copia a ciegas con la primera y repiten la prueba 1 con ella. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

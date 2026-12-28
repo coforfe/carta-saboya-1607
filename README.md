@@ -139,6 +139,23 @@ Both folios are counted. The signs are small and alike (the 5, the hooked s and 
 
 ---
 
+### A second copy, made blind, confirms the reading of the folio set aside · 28 December 2026
+
+![Strip of f. 299v and, below, what the key gives on line v02 with the first copy and with the second](docs/img/copia_ciega.jpg)
+
+*Above, one of the strips of f. 299v that the second reader copied. Below, what the key gives on line v02 with each copy. Photo:
+Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped and contrast-enhanced.*
+
+- **Second copy, made blind.** Another reader (a separate AI session) copied ff. 299r and 299v again from the photos alone, without
+  seeing the first copy or the key (`resultados/transcripcion_v2_ciega.txt`). The first copy is left untouched.
+- **The two copies agree** on 91% of the signs and on 93% of the letters the key gives (`resultados/comparar_copias_v1.txt`). The
+  second reader named separately some shapes that the first copy groups together (for example the "hooked s" and the 5); they are
+  mapped before comparing. What changes most: q/f, #/t, 4/D and 6/b, signs that look very much alike.
+- **Test 1, repeated with the blind copy of the folio set aside** (same measure, key and seed; `analisis/prueba_reserva_ciega.py`):
+  42.8% of the letters fall inside words of the *Quijote* (first copy, 32.3%; best of 1,000 shuffled keys, 19.1%), and naturalness
+  rises from -1.149 to -1.014 (shuffled, at most -1.515). **The reading of the verso did not depend on the copyist knowing the key.**
+- Limit: the mapping of names was decided by looking at both copies together; both readers are AI sessions, not people.
+
 ### Test 1 and first reading · 26 December 2026
 
 ![A line of cipher with its reading below](docs/img/linea.jpg)
@@ -169,8 +186,8 @@ Naturalness measures how much the letter sequences resemble those of the Spanish
 
 ## Limits
 
-- A single transcription, with no second reader. The signs are small and alike.
-- **The check is not blind:** whoever copied the folio set aside already knew the key.
+- Two independent transcriptions (they agree on 91% of the signs), both made by AI sessions: a human reader is still missing. The signs are small and alike.
+- The first check was not blind: whoever copied the folio set aside already knew the key. It was repeated with a copy made blind and comes out better (42.8% against 32.3%).
 - It is a chronicler's copy, not the original.
 - The prediction was saved in the history before the result, but that history was made on the author's computer.
 
@@ -197,9 +214,11 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/tabla_1607.py resultados/transcripcion_v1_trabajo.txt
 python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/comparar_copias_v1.py .
+python3 -I analisis/prueba_reserva_ciega.py .
 ```
 
-The first command compares hashes; the second reads the working folio; the third repeats test 1 (it needs *Don Quixote*); the fourth checks the reading against the key. The transcription was made by a model looking at the images, so no script can repeat it.
+The first command compares hashes; the second reads the working folio; the third repeats test 1 (it needs *Don Quixote*); the fourth checks the reading against the key. The last two compare the blind copy with the first and repeat test 1 with it. The transcription was made by a model looking at the images, so no script can repeat it.
 
 ## Credits
 

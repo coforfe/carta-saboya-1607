@@ -1,0 +1,110 @@
+# Segunda copia a ciegas frente a la primera (Saboya 1607, ff. 299r-299v). Nombres traducidos: [('$', '5'), ('(', 'n'), ('9', 'q'), ('=', '+'), ('S', '5'), ('T', '+')]
+signos v1 1361, v2 1360
+acuerdo en signos, nombres tal cual: 0.763
+acuerdo en signos, nombres traducidos: 0.911
+acuerdo en letras leídas con la tabla de 1607: 0.928
+cambios más frecuentes (v1 -> v2, nombres traducidos):
+  'q' -> 'f': 9
+  '+' -> '-': 6
+  '#' -> 't': 5
+  '4' -> 'D': 4
+  'D' -> '4': 4
+  'S' -> '5': 4
+  'b' -> '6': 4
+  't' -> '#': 4
+  '-' -> 'x': 3
+  'f' -> 'q': 3
+  'y' -> 'p': 3
+  '5' -> '-': 2
+  '6' -> 'b': 2
+  'o' -> 'w': 2
+  'q' -> 'F': 2
+  't' -> '+': 2
+  'v' -> 'b': 2
+  'w' -> '6': 2
+  'x' -> 'X': 2
+  'y' -> 'q': 2
+  '#' -> '+': 1
+  '#' -> '-': 1
+  '%' -> 'v#': 1
+  '+' -> '7': 1
+  '+' -> 't': 1
+
+00  v1 nosetratenl
+     v2 nosetratenl
+01  v1 osnegocioscomoseeaeec
+     v2 osnegocioscomoseeaeeceae
+02  v1 lyaoeasuaugotaeuesiensteeaeafaltanosmyua
+     v2 faoeasrargoyraeuesiesteeaeafaltanosmyra
+03  v1 sinoaeecerunodelostresquesonserafinouer
+     v2 sinoaeecerunodeloutresqubseenserafiaorer
+04  v1 onaybaronyoqresonlosmasconfidentesdelea
+     v2 onaoaaonyoqresonlosmasconfidbntesdelea
+05  v1 reecontraryadeladecomosdisegurodaldcoo
+     v2 rdecontraryadeaadecomosdisegurodaldceo
+06  v1 marquesentenderaercardenaqaldobrandin
+     v2 marquesentenderaelcaronaqaldobuandsn
+07  v1 estaenlecamaconcalenturacontinuaymuieen
+     v2 estaenlecamaconcqlenturacontinuaymuieen
+08  v1 igosocreoiodeeenaidecongocadelascosasea
+     v2 igosocreoiodeeenaidecongocadelascosasea
+09  v1 saaselsueliceadeeerdonaelesinoleaeod
+     v2 raselsueliceadeeerdonaelesinoaeaeod
+10  v1 ioarenteraupartucularcuentadetodolosi
+     v2 idarenteraueartucularcuentadetodolos
+11  v1 cedideuesugraueenfermedadloaestorbaddiquen
+     v2 cedideuesugraueonfermedadloaestoroadiqusn
+12  v1 odesosiemeredeaseguruedeseosmesde
+     v2 oedesdsiemeredeaseguruedeseosmesde
+13  v1 serrurfecomonoseaestorbadoniengenado
+     v2 serruraecomonoseaestoubadonienginado
+14  v1 comoeleresueonedesusminustroslruden
+     v2 comoeleresueonedesusminustroslarumen
+15  v1 cuadeumestelauemireaeorelbuengeneraldela
+     v2 cuadeumestelquemirelaeorelbuengeneraldela
+16  v1 crustiandaduparticulerdesuseruicuoirein
+     v2 erustiandaduearticulerdesuseruicuoirein
+17  v1 osidetodosuscriadosf
+     v2 osidetodosuscriadosf
+18  v1 enlosiapropuestosacreaturasdea
+     v2 enlosiaeuoeuestosacrerturaudea
+19  v1 ldobrandinoabrafaciluadeneacerunodelossil
+     v2 ldobaaninaobrafaciauaadeneacerunodelossil
+20  v1 oscardenalesusuasalosyefecionadoslaiuda
+     v2 oscardenalesusuasalosyefecionadoslaiua
+21  v1 ranenelosielcardenalgimnasioaeased
+     v2 raneselosielcurdenalgimnasioaeased
+22  v1 oeoraquiufuenuncionfueseconfidenteqcreoq
+     v2 oeouaquiufuenuncionfueseconfidenteqcreoq
+23  v1 ueeeldobranadinouendramasenelqueeningunoysi
+     v2 ueeeldobranadinouendaqmasenelqueeningunousi
+24  v1 seraseruidoembiaraunloscardenalesqueqred
+     v2 seraseruidoembiaraunloscardenalesquequed
+v01  v1 qneneseanpsondemrceaceeeecferueenciayt
+     v2 aneneseanesondemrceaceeeceruenciayt
+v02  v1 ieneneacienduaquegastplnoseriaqueuegeanuisu
+     v2 ieneneaciendaquegasternoseriaquedegrandisy
+v03  v1 moseruicuoaeuesremosnoades
+     v2 moseruicmoaeuesremosnoades
+v04  v1 arosoaoquegondiqueestanuiesoque
+     v2 aosoloquegondiqueestanuiesoque
+v05  v1 noseeuedemenearderndasiaayaosdeytaaia
+     v2 noseeuedemeseardeunasilaylosdeytalia
+v06  v1 tienenentreelostantosinteresesyracio
+     v2 tienenentreelostantosinteresesyfacion
+v07  v1 essinosondelosaaemanesyoria
+     v2 essinosondelosalemanesyoria
+v08  v1 eiensoqueayeocoryarieoresoque
+     v2 eiensoqueayeocofyarieoresoque
+v09  v1 iayoruesentantosaoscriarode
+     v2 iayofuesentantosaoscriadode
+v10  v1 quedesisoloseicyesenundaeeqetandalrda
+     v2 quedesisoloseicuesenunaeulqetandalerda
+v11  v1 anadiendoseaeaosaosquetiendnobl
+     v2 anauiendoseaeloslosquetiennobl
+v12  v1 daciondieserearciaaesuyosoaosamaaconten
+     v2 daciondieserearcialesuyosolosamalconten
+v13  v1 losdeotrasfecyoneseriesenescauiaryai
+     v2 rosdeotrasfecyoneseuriesenescluiryaiudar
+v14  v1 aaosqueeareciesemesoryfuesededustode
+     v2 aaosqueearecieseeesoryfuesededustode
