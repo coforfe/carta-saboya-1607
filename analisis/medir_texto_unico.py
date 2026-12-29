@@ -2,7 +2,8 @@
 Uso: python3 -I analisis/medir_texto_unico.py . antes|despues
 1) naturalidad y letras en palabras del Quijote, como en prueba_reserva.py, en cada folio y copia;
 3) segundo valor del 5 sencillo: para cada letra X, naturalidad si cada 5 puede valer «e» o X (la mejor elección, buscada con un haz).
-4) valor de la § (S doble): naturalidad de cada letra X puesta en todas las §, con lo demás igual."""
+4) valor de la § (S doble): naturalidad de cada letra X puesta en todas las §, con lo demás igual.
+5) lo mismo con las «b» de la copia A que tienen forma de v. 6) y con ♀ y Ω con raya, probando cada letra sencilla y doble."""
 import json, math, re, sys, unicodedata
 from collections import Counter
 from pathlib import Path
@@ -52,6 +53,20 @@ def main():
         for n, fs in (("299r", "r"), ("299v", "v"), ("los dos", "rv")):
             L = sorted(((round(sum(nat(s) * (len(s) - 3) for s in (sel(J[f], {**T.VALOR, "$": X}) for f in fs)) / sum(len(J[f]) - 3 for f in fs), 4), X) for X in ABC), reverse=True)
             res.setdefault("valor_de_la_doble", {})[n] = [[x, v] for v, x in L]; print("doble", n, sum(J[f].count("$") for f in fs), [f"{x} {v}" for v, x in L[:6]], "e:", dict((x, v) for v, x in L)["e"])
+        ma = json.load(open(R / "resultados/texto_unico_b_con_forma_de_v.json")); lin = {}
+        for l in open(R / "resultados/transcripcion_v3_unica.txt", encoding="utf-8"):
+            if l[0] != "#": k, _, x = l.rstrip("\n").partition(" "); lin[k] = x
+        for k, i in sorted(ma, key=lambda m: -m[1]): assert lin[k][i] == "v"; lin[k] = lin[k][:i] + "&" + lin[k][i + 1:]
+        Jm = {f: "".join(re.sub(r"\[[^\]]*\]|\{[^}]*\}|[?\s]", "", lin[k]) for k in sorted(lin) if k[0] == f) for f in "rv"}; assert all(Jm[f].replace("&", "v") == J[f] for f in "rv")
+        def prueba(sig, op, V):
+            o = []
+            for X in op: s = [sel(Jm[f], {**V, sig: X}) for f in "rv"]; o.append((round(sum(nat(x) * (len(x) - 3) for x in s) / sum(len(x) - 3 for x in s), 4), X))
+            return [[x, v] for v, x in sorted(o, reverse=True)]
+        V1 = {**T.VALOR, "$": res["valor_de_la_doble"]["los dos"][0][0], "&": "u"}; res["valor_de_la_b_con_forma_de_v"] = prueba("&", ABC, V1); print("b con forma de v:", len(ma), res["valor_de_la_b_con_forma_de_v"][:5], "u:", dict(map(tuple, res["valor_de_la_b_con_forma_de_v"]))["u"])
+        V1["&"] = res["valor_de_la_b_con_forma_de_v"][0][0]
+        for g, n in (("F", "♀ con raya"), ("W", "Ω con raya"), ("O", "círculo con cruz y raya")):
+            c = sum(Jm[f].count(g) for f in "rv")
+            if c: res[f"valor_de_{g}"] = prueba(g, list(ABC) + [x + x for x in ABC], V1); print(n, c, res[f"valor_de_{g}"][:5])
         VAL["$"] = res["valor_de_la_doble"]["los dos"][0][0]
         for f in "vr":
             L = sorted(((round(haz(J[f], X)[0], 4), X) for X in ABC), reverse=True); s0 = sel(J[f], {**VAL, "5": "e"}); s = haz(J[f], "p")[1]

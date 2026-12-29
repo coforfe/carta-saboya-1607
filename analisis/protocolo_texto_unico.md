@@ -66,3 +66,12 @@ Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 2
 - **Aviso.** Las dos ideas salen de mirar los sitios en su contexto («partbcular», «serubcuo», «entre eFos», «a eFos los que tienen»): no son a ciegas. Las clases de forma, sí.
 - La tabla sellada `tabla_1607.py` no se toca. Si se cumplen, los valores nuevos van en una tabla aparte (`tabla_1607_v2.py`), y con ella se vuelve a medir.
   Eso es edición, no una prueba nueva de la clave: ya no queda texto apartado.
+
+## Tercer añadido (antes de medir)
+
+- **Cartilla:** en 17 de los 21 sitios los lectores 3 y 4 ven lo mismo. Lo que describen con palabras se pasa a signos en `texto_unico.py` (`DESCRITO`), con el motivo.
+- **6, b, v:** los dos lectores coinciden en 82 de 88. La «b» no es un signo: 10 tienen forma de v, 8 de 6 y 4 quedan a medias (se dejan como b).
+- **Horquilla con dos patas (Z):** los dos lectores juntan, sin saber qué se buscaba, los mismos tres sitios: r06, v10 y v13. Las copias habían puesto ahí 5, X y ♀.
+- **Círculo abierto con raya larga (0):** dos sitios, r22 y v05. Los dos lectores dicen que es el mismo signo y que no está en la cartilla.
+- Con tres y dos usos no hay prueba posible para Z ni para 0: si se les da valor, será **inferido**.
+- El texto único queda cerrado en el commit que lleva este añadido. Después se mide.

@@ -1,0 +1,138 @@
+sitio	tipo	copia_A	copia_B	lector1	lector2	lector3	lector4	queda	nota
+r01:6	repaso	q	f	A	A			q	
+r02:21	diferencia	-	4	B	ninguna	?	?6o	4	sin mayoría: copia B
+r03:0	diferencia	fv	p	ninguna	ninguna	0	0	?	signo corregido o sobrescrito; los cuatro
+r03:12	diferencia	%	v#	B	B			v#	
+r03:20	diferencia	o	-	B	B			-	
+r03:27	repaso	q	f	A	A			q	
+r03:32	repaso	q	f	A	A			q	
+r03:38	diferencia	t	#	B	B			#	
+r03:5	repaso	q	f	A	A			q	
+r03:7	diferencia	t	#	A	A			t	
+r03:9	diferencia	t	#	A	B	0	t	t	cartilla, lector 4 con el 1 o el 2
+r04:17	diferencia	w	6	A	A			w	
+r04:24	diferencia	D	A	A	A			D	
+r04:26	diferencia	1	54	A	A			1	
+r04:34	diferencia	o	f	A	A			o	
+r04:36	diferencia	t	#	A	A			t	
+r05:29	diferencia	4	A	A	A			4	
+r05:3	diferencia	vAqy	1ff	A	A			vAqy	
+r06:1	diferencia	5	+	ninguna	ninguna	0	0	Z	horquilla con dos patas: juicio_horquilla
+r06:14	diferencia	f	q	A	A			f	
+r06:15	repaso	q	f	A	A			q	
+r06:37	diferencia	1	4	B	B			4	
+r07:17	diferencia	y	f	B	B			f	
+r07:21	diferencia	+4	1	A	A			+4	
+r07:31	diferencia	#	t	A	B	t	t	t	cartilla, los dos
+r07:32	repaso	q	f	A	A			q	
+r07:35	diferencia	n	w	A	ninguna	n	n	n	cartilla, los dos
+r08:16	diferencia	x	X	A	A			x	
+r08:3	repaso	q	f	A	A			q	
+r08:9	repaso	q	f	A	A			q	
+r10:0	diferencia	wq	y	A	A			wq	
+r10:31	diferencia	f	q	A	A			f	
+r11:1	diferencia	1	+	B	B			+	
+r11:36	diferencia	n	-	ninguna	ninguna	%	%	%	cartilla, los dos
+r12:15	diferencia	5	1	A	A			5	
+r12:33	diferencia	A	1	A	ninguna	A	A	A	cartilla, los dos
+r12:35	diferencia	+	-	A	A			+	
+r12:40	diferencia	D	w	A	A			D	
+r12:7	diferencia	D	4	A	A			D	
+r13:1	diferencia	-	4	A	A			-	
+r13:11	diferencia	4	D	A	A			4	
+r13:4	diferencia	I	+	A	A			I	
+r14:21	diferencia	#	t	A	A			#	
+r14:31	diferencia	5	n	A	A			5	
+r14:6	diferencia	p	f	ninguna	ninguna	0	0	9	círculo con rabo largo, sin raya que lo cruce; los cuatro lectores
+r15:31	diferencia	5	-	A	A			5	
+r15:34	diferencia	+	7	A	A			+	
+r15:8	diferencia	4	D	B	B			D	
+r16:12	diferencia	x	X	B	B			X	
+r16:2	repaso	q	f	A	A			q	
+r16:20	diferencia	-	f	B	B			f	
+r16:33	diferencia	D	4	A	A			D	
+r17:0	diferencia	8	5	A	A			8	
+r17:25	diferencia	6	b	A	A			6	
+r19:23	diferencia	q	y	A	A			q	
+r19:28	diferencia	w	6	A	A			w	
+r19:30	diferencia	D	4	A	A			D	
+r19:9	diferencia	#	t	A	A			#	
+r20:10	diferencia	-	x	A	A			-	
+r20:11	diferencia	x	-	A	A			x	
+r20:14	repaso	q	f	A	A			q	
+r20:19	diferencia	f	q	A	A			f	
+r20:22	diferencia	-	x	ninguna	ninguna	0	+	-	los cuatro descartan la x de la copia B: solo está el borrón
+r20:4	diferencia	y	f	A	A			y	
+r20:7	diferencia	+	-	A	A			+	
+r21:17	repaso	q	f	A	A			q	
+r21:37	diferencia	+	-	A	A			+	
+r22:1	repaso	q	f	A	A			q	
+r22:13	diferencia	x	t	B	B			t	
+r22:31	repaso	q	f	A	A			q	
+r22:4	diferencia	o	w	ninguna	ninguna	0	0	0	círculo abierto con raya larga; los dos lo igualan con v05:11
+r23:20	diferencia	6	b	A	A			6	
+r23:3	diferencia	#	t	A	A			#	
+r24:20	diferencia	yx	fX	A	A			yx	
+r24:23	repaso	q	f	A	A			q	
+r24:40	diferencia	v	b	A	A			v	
+r25:18	repaso	q	f	A	A			q	
+r25:38	diferencia	#	t	B	B			t	
+r25:4	repaso	q	f	A	A			q	
+v01:0	diferencia	X	x	B	B			x	
+v01:23	diferencia	5	-	B	B			-	
+v01:27	diferencia	p	-	ninguna	ninguna	q	q	q	cartilla, los dos
+v01:31	diferencia	5	-	ninguna	ninguna	6+	6+	+	una cruz, los cuatro; la 6 que citan el 3 y el 4 es la vecina
+v02:12	diferencia	t	-	B	B			-	
+v02:22	diferencia	f	y	B	B			y	
+v02:31	diferencia	b	6	B	B			6	
+v02:33	diferencia	t	+	B	B			+	
+v02:36	diferencia	4	y	B	B			y	
+v02:37	repaso	q	f	A	A			q	
+v02:39	diferencia	t	+	B	B			+	
+v02:41	diferencia	wb	Wv	B	B			Wv	
+v03:5	diferencia	b	6	B	B			6	
+v03:8	diferencia	b	7	ninguna	ninguna	v	v	v	cartilla, los dos
+v04:1	diferencia	#	-	ninguna	ninguna	+	+	+	cartilla, los dos
+v04:5	diferencia	q	f	B	B			f	
+v05:11	diferencia	o	w	ninguna	ninguna	0	0	0	el mismo signo que r22:4, los dos
+v05:17	diferencia	#	t	B	B			t	
+v05:19	diferencia	+	-	B	B			-	
+v05:23	diferencia	q	F	B	B			F	
+v05:26	diferencia	q	f	B	B			f	
+v05:34	diferencia	q	f	B	B			f	
+v05:5	diferencia	b	6	B	B			6	
+v06:12	diferencia	f	F	B	B			F	
+v06:26	diferencia	D	4	B	ninguna	+	+	+	cartilla, los dos
+v06:31	diferencia	y	p	B	B			p	
+v06:36	diferencia	-	o	B	B			o	
+v07:16	diferencia	q	f	B	B			f	
+v08:17	diferencia	y	p	B	B			p	
+v09:17	diferencia	q	f	B	B			f	
+v09:24	diferencia	#	+	B	B			+	
+v09:5	diferencia	y	p	B	B			p	
+v09:8	diferencia	w	W	B	B			W	
+v10:15	diferencia	v	b	A	A			v	
+v10:22	diferencia	+	-	B	B			-	
+v10:25	diferencia	5	6f	ninguna	B	$f	$f	$f	cartilla, los dos
+v10:36	diferencia	-	5	B	ninguna	?	?	-	borrón, los dos: ya está el ? de la copia A
+v10:38	repaso	q	f	A	A			q	
+v11:14	diferencia	q	F	B	B			F	
+v11:17	diferencia	q	f	B	B			f	
+v11:27	diferencia	+	-	B	B			-	
+v11:3	repaso	q	f	A	A			q	
+v11:4	diferencia	+	t	A	A			+	
+v12:18	diferencia	q	f	B	B			f	
+v12:20	diferencia	wb	W6	B	B			W6	
+v12:26	diferencia	q	f	B	B			f	
+v12:29	repaso	q	f	A	A			q	
+v12:32	diferencia	q	f	B	B			f	
+v13:0	diferencia	f	y	ninguna	ninguna	0	X	Z	horquilla con dos patas: juicio_horquilla
+v13:19	diferencia	-	t	A	ninguna	-	-	t+	los cuatro ven un solo signo de palos con una raya, y una cruz detrás; no hay #
+v13:25	diferencia	4	D	B	B			D	
+v13:28	diferencia	q	f	B	B			f	
+v13:31	diferencia	q	-	B	B			-	
+v13:36	diferencia	#	t	B	B			t	
+v14:1	repaso	q	f	B	B			f	
+v14:16	diferencia	74	5D	A	A			74	
+v14:26	diferencia	4	D	A	A			4	
+v14:5	diferencia	b	6	B	B			6	
