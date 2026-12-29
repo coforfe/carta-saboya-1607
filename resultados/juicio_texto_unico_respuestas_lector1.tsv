@@ -1,0 +1,162 @@
+n	respuesta	seguridad	motivo
+1	b	media	triángulo cerrado; el palo derecho no baja de la base
+2	a	media	palo recto y 4 muy juntos, como el signo doble; el palo no tiene la curva clara de la s
+3	b	alta	rombo con rabo sin rayita
+4	b	alta	triángulo con rabo sin rayita
+5	a	alta	triángulo cerrado sin palo que baje
+6	b	alta	círculo con rayita que cruza el rabo
+7	a	alta	rombo con rabo sin rayita
+8	a	alta	círculo con rayita que cruza el rabo
+9	a	media	dos palos con una sola raya fina; zona con tinta traspasada
+10	a	alta	rombo con rabo sin rayita
+11	ninguna	baja	entre la b y la x hay un signo muy emborronado, un palo grueso con barra arriba y pie; no se reconoce como x
+12	b	media	tras la s hay una o y un 2 de rabo largo sin unir, como el signo de arco partido; no hay cruz
+13	a	alta	palos cruzados por dos rayas
+14	a	alta	rombo con rabo sin rayita
+15	b	alta	8 de dos lazos
+16	a	media	primer trazo curvo y segundo que sube a la derecha
+17	a	alta	dos trazos en v con cabeza, sin lazo
+18	a	media	trazo alto curvado arriba y lazo redondo abajo
+19	a	alta	6 de trazo alto curvado
+20	a	alta	círculo con cruz a la derecha
+21	b	alta	círculo con rayita que cruza el rabo
+22	ninguna	media	entre el signo de trazo alto y la s hay una cruz suelta unida a la s; ni otra s ni nada
+23	b	media	lazo anguloso con rabo sin rayita; mancha al lado
+24	a	media	cruz sola, sin triángulo; delante hay un palo muy tenue
+25	ninguna	baja	o abierta con rabillo largo a la derecha a media altura; le falta el palo vertical de b y el arco de a
+26	a	alta	rombo con rabo sin rayita
+27	a	alta	círculo con rayita que cruza el rabo
+28	a	alta	rombo con rabo sin rayita
+29	b	media	el palo baja de la barra y la barra lo cruza
+30	b	alta	triángulo con rabo sin rayita
+31	ninguna	baja	palo con gancho arriba, barra solo a la derecha y pie horizontal; algo más cerca de la s
+32	a	alta	8 cerrado
+33	b	media	entre la s y la cruz siguiente hay un solo signo de palos cruzados, aunque parece de una raya
+34	b	alta	4: la barra cruza el palo y este baja
+35	b	alta	triángulo sin rabo
+36	a	media	dos palos con una sola raya
+37	a	alta	signo con lazo y rabo
+38	a	alta	rombo con rabo sin rayita
+39	b	alta	arco con espiral y rabo
+40	a	alta	círculo con rayita que cruza el rabo
+41	b	alta	dos trazos en v, sin lazo
+42	a	alta	3 claro
+43	b	alta	círculo con rayita que cruza el rabo
+44	a	media	dos rayas, la segunda corta; tinta muy tenue
+45	b	alta	un solo trazo de s, sin 4 detrás
+46	a	alta	6 de trazo alto curvado
+47	a	baja	renglón tachado; hay un 4 escrito encima, a la derecha del 8; lo de debajo no se ve
+48	b	media	cruz tenue entre el 6 y la x
+49	b	alta	palos cruzados por dos rayas
+50	a	alta	círculo con rayita que cruza el rabo
+51	a	alta	cruz con barra que la atraviesa, y 4 separado
+52	b	alta	una sola raya arriba y palos unidos por el pie
+53	b	alta	lazo cerrado a la derecha
+54	b	alta	horquilla abierta con rabo sin rayita
+55	a	alta	círculo con rayita que cruza el rabo
+56	b	media	rombo abierto con rabo sin rayita
+57	a	media	dos rayas tenues; tinta traspasada
+58	b	media	x con el brazo izquierdo en arco grande; sin o suelta encima
+59	a	alta	se ven la v, el ángulo, el rombo con rabo y la horquilla
+60	b	alta	círculo con rayita en el rabo y raya encima
+61	b	alta	rombo con rabo sin rayita
+62	b	media	tras la primera cruz hay otro palo con barra, unida a los dos palos siguientes
+63	b	alta	media luna y 4 cruzado
+64	ninguna	media	s, luego un signo parecido a una s doble y no a un 6, luego círculo entintado con rayita en el rabo, que falta en b
+65	a	alta	una sola raya y palos unidos por el pie
+66	a	alta	rombo con rabo sin rayita
+67	a	alta	x sin o encima; el punto gordo queda aparte
+68	a	alta	rombo con rabo sin rayita
+69	a	media	dos palos unidos arriba, sin espiral ni rabo
+70	b	alta	lazo cerrado a la derecha
+71	ninguna	baja	círculo con rabo sin rayita, con una curva suelta a la izquierda y un trazo ondulado hasta la x
+72	a	alta	una sola raya larga y palos unidos por el pie
+73	a	alta	horquilla abierta con rabo sin rayita
+74	b	alta	el palo baja de la barra y la barra lo cruza
+75	a	alta	6 de cuerpo redondo y trazo alto
+76	b	alta	hay una x entre el 4 y el ángulo
+77	b	media	triángulo bajo de tinta tenue; sin arco
+78	b	alta	círculo con rayita que cruza el rabo
+79	a	alta	triángulo con rabo sin rayita
+80	b	alta	dos trazos en v, sin lazo
+81	a	alta	rombo con rabo sin rayita
+82	ninguna	media	entre el 8 y la s hay un cuadrado o rombo grande con rabo, muy entintado; sin el lazo de a, y en b no hay nada
+83	b	media	triángulo cerrado; el palo no baja de la base
+84	a	alta	ángulo sin barra
+85	a	media	x sin o encima; algo borrosa
+86	a	alta	dos palos sobre la misma barra: cruz tras la a+
+87	a	media	triángulo cerrado; el palo no baja
+88	a	media	una sola raya gruesa; borrón al final
+89	ninguna	media	o abierta con rabillo grueso a la derecha a media altura, sin palo vertical ni arco; igual que la 25
+90	b	alta	lazo cerrado a la derecha
+91	a	alta	3 claro
+92	a	alta	cruz entre el 6 y la s
+93	a	alta	nada entre la a+ y el signo doble
+94	b	alta	arco con espiral pequeña y pie
+95	a	alta	una cruz sola y luego la x
+96	a	alta	6 de trazo alto curvado
+97	a	media	dos palos con una raya arriba y unidos por el pie; el segundo se curva
+98	a	alta	horquilla abierta con rabo
+99	a	alta	signo con lazo y rabo
+100	a	media	dos rayas paralelas sin el palo de la derecha; no hay cruz
+101	b	media	solo un 4 abierto tras el 8; no hay palo suelto delante
+102	a	media	hay un signo con rabo muy entintado entre la s y la x; la rayita no se distingue bien
+103	b	alta	lazo pequeño en lo alto a la derecha
+104	b	alta	rombo entintado con rabo sin rayita
+105	b	alta	8 de dos lazos
+106	b	media	un solo palo vertical en la barra; la x está emborronada
+107	b	alta	círculo con rayita que cruza el rabo
+108	a	alta	raya encima del arco y signo en v al final
+109	b	alta	raya encima
+110	ninguna	media	entre la x y el signo doble hay una cruz de un solo palo; ni almohadilla ni nada
+111	a	media	triángulo cerrado; la base apenas asoma a la derecha
+112	a	alta	un solo palo vertical en la barra
+113	a	alta	rayita en el rabo y raya encima
+114	a	alta	rayita que cruza el rabo; el círculo está casi abierto arriba
+115	a	alta	rayita en el rabo y raya encima
+116	a	alta	horquilla sin rayita y x sin o
+117	a	media	s de trazo doble
+118	b	alta	círculo con rayita que cruza el rabo
+119	b	media	espiral con arco y rabo a la derecha; mancha encima
+120	b	media	una sola raya; hay líneas tenues alrededor
+121	b	alta	círculo con rayita que cruza el rabo
+122	a	media	palo que baja de la barra; no hay triángulo cerrado
+123	a	alta	horquilla abierta con rabo sin barra
+124	b	media	trazo en v y palos cruzados por rayas; no se ven los puntos de a
+125	a	alta	un solo palo cruzado
+126	a	media	trazo alto con remate a la derecha, aunque la base es puntiaguda
+127	a	alta	6 de trazo alto curvado
+128	b	alta	cruz de un palo; la barra llega al signo siguiente
+129	b	alta	rombo con rabo sin rayita
+130	b	media	hay una s rellena de tinta entre los dos
+131	ninguna	baja	tras el arco hay un trazo inclinado con un borrón arriba y un punto; no se reconoce el signo doble de a
+132	ninguna	media	parece el signo en v de otras preguntas: trazo curvo más brazo derecho; ni b ni media luna sola
+133	b	alta	x sin o encima
+134	b	alta	a+ clara al final, borrosa a la izquierda
+135	a	alta	dos rayas
+136	a	alta	dos rayas
+137	a	alta	círculo con rayita que cruza el rabo
+138	a	alta	arco con espiral y rabo
+139	a	media	ángulo cuyo trazo izquierdo pasa bajo el borrón; no hay 4
+140	a	alta	triángulo con rabo sin rayita
+141	a	alta	solo la horquilla; no hay rombo
+142	b	media	un palo cruzado cuya barra llega al palo siguiente
+143	b	alta	un solo palo cruzado
+144	b	media	una s de trazo doble; podrían ser dos s pegadas
+145	a	media	arco tenue, como borrado, y vértice de rombo con rabo
+146	ninguna	media	círculo cerrado con rabo, sin rayita y sin el lazo inicial de b
+147	b	alta	círculo con cruz a la derecha
+148	b	media	trazo de s escrito encima de una almohadilla, entre la x y otra almohadilla
+149	a	alta	círculo con rayita que cruza el rabo
+150	b	alta	solo un 4 y luego la cruz
+151	b	alta	rombo con rabo sin rayita
+152	ninguna	media	horquilla abierta arriba y, en vez de rabo, un arco abajo; sin rayita recta
+153	a	alta	rombo con rabo sin rayita
+154	a	alta	triángulo con base
+155	a	alta	círculo con rayita que cruza el rabo
+156	b	alta	un solo palo cruzado
+157	b	alta	raya encima del arco y 6 de trazo alto
+158	a	alta	dos a+ seguidas, sin cruz entre ellas
+159	b	alta	dos rayas
+160	b	alta	círculo con cruz tenue a la derecha
+161	b	media	un solo palo con barra unida a los vecinos

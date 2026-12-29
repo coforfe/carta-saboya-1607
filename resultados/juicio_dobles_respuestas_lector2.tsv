@@ -1,0 +1,176 @@
+n	clase	seguridad	motivo
+1	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+2	sencillo	alta	dos S sencillas seguidas y separadas, cada una de una línea; no es una doble
+3	doble	media	hueco cerrado a la derecha del cuerpo; ancha, aunque la tinta vecina también es gruesa
+4	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+5	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+6	doble	alta	dos líneas paralelas finas con hueco claro
+7	sencillo	media	línea única algo borrosa; sin hueco visible
+8	doble	alta	dos líneas con hueco y cola fina curva abajo
+9	sencillo	media	línea única algo borrosa; sin hueco visible
+10	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+11	otro	alta	signo en forma de x con un ganchillo encima
+12	doble	alta	dos líneas separadas bajo un remate común; más ancha que los vecinos
+13	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+14	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+15	doble	alta	dos líneas con hueco claro y cola fina
+16	sencillo	media	una sola línea, poco curvada
+17	otro	media	trazo largo inclinado con otra línea fina a la izquierda y borrón al pie; no tiene forma de S
+18	sencillo	alta	dos S sencillas seguidas y separadas, cada una de una línea; no es una doble
+19	sencillo	alta	línea única; otra S sencilla al lado, separada
+20	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+21	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+22	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+23	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+24	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+25	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+26	doble	media	lazo hueco en el centro, con remate y cola de una línea
+27	sencillo	media	línea única algo borrosa; sin hueco visible
+28	sencillo	media	línea única algo borrosa; sin hueco visible
+29	doble	baja	signo muy emborronado sobre rayas horizontales; abajo parecen verse dos líneas y cola; podría ser una corrección
+30	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+31	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+32	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+33	doble	media	cuerpo el doble de ancho que el remate, casi relleno, con espolón a la derecha
+34	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+35	sencillo	media	S pequeña de una línea, enlazada con el trazo del vecino
+36	sencillo	media	una sola línea, poco curvada
+37	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+38	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+39	doble	alta	S ancha rellena con cola fina curva; vecinos más finos
+40	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+41	sencillo	media	línea única algo borrosa; sin hueco visible
+42	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+43	sencillo	media	línea única algo borrosa; sin hueco visible
+44	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+45	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+46	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+47	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+48	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+49	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+50	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+51	otro	media	cruz enlazada en el centro; la S, cortada en el borde derecho, parece de una línea
+52	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+53	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+54	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+55	sencillo	alta	línea única; otra S sencilla al lado, separada
+56	sencillo	alta	una sola línea, enlazada con la cruz de la izquierda
+57	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+58	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+59	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+60	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+61	doble	alta	ancha, rellena arriba y con dos líneas y hueco abajo; vecinos finos
+62	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+63	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+64	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+65	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+66	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+67	sencillo	media	una sola línea fina; trazos claros de fondo alrededor
+68	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+69	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+70	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+71	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+72	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+73	doble	alta	cuerpo muy ancho relleno de tinta; vecinos finos
+74	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+75	sencillo	media	línea única con remate superior grueso; vecinos igual de gruesos
+76	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+77	sencillo	media	una sola línea fina; trazos claros de fondo alrededor
+78	doble	alta	dos líneas con hueco en el centro
+79	sencillo	media	una sola línea fina; trazos claros de fondo alrededor
+80	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+81	sencillo	media	una sola línea fina; trazos claros de fondo alrededor
+82	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+83	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+84	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+85	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+86	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+87	sencillo	media	una sola línea angulosa, con raya horizontal a media altura
+88	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+89	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+90	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+91	sencillo	media	línea única algo borrosa; sin hueco visible
+92	otro	alta	solo una raya horizontal
+93	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+94	sencillo	baja	parte alta de una línea; la baja, tapada por un borrón; no se distinguen dos líneas
+95	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+96	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+97	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+98	sencillo	media	línea única algo borrosa; sin hueco visible
+99	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+100	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+101	sencillo	media	línea única gruesa y borrosa, sin hueco
+102	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+103	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+104	sencillo	alta	una sola línea, enlazada con la cruz de la izquierda
+105	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+106	sencillo	alta	una sola línea, enlazada con la cruz de la izquierda
+107	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+108	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+109	sencillo	alta	línea única; otra S sencilla al lado, separada
+110	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+111	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+112	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+113	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+114	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+115	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+116	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+117	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+118	sencillo	media	línea única algo borrosa; sin hueco visible
+119	sencillo	media	línea única, algo más gruesa que el asta del vecino pero sin hueco
+120	doble	alta	dos líneas separadas bajo un remate común; parece el mismo signo que el 12
+121	sencillo	media	recorte corrido: en el centro hay un 4; la S, entera a la izquierda, es de una línea
+122	doble	alta	dos líneas paralelas separadas, remate y cola finos
+123	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+124	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+125	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+126	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+127	sencillo	media	línea única algo borrosa; sin hueco visible
+128	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+129	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+130	doble	alta	ancha y rellena con cola fina curva; vecinos más finos
+131	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+132	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+133	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+134	doble	alta	dos líneas con hueco en el centro; la S vecina es de una línea
+135	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+136	sencillo	alta	una sola línea; las manchas claras de alrededor son de fondo
+137	sencillo	alta	una sola línea, enlazada con la cruz de la izquierda
+138	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+139	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+140	sencillo	baja	más gruesa que los vecinos, pero de ancho seguido y sin hueco; podría estar rellena
+141	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+142	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+143	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+144	sencillo	media	línea única algo borrosa; sin hueco visible
+145	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+146	sencillo	alta	línea única; otra S sencilla al lado, separada
+147	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+148	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+149	sencillo	media	una sola línea angulosa, con raya horizontal a media altura
+150	otro	alta	solo una raya horizontal
+151	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+152	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+153	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+154	sencillo	media	línea única algo ancha en la diagonal, sin hueco claro
+155	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+156	otro	alta	un 6 enlazado con un 2, sin S
+157	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+158	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+159	otro	media	mancha y un signo tachado parecido a un 8; a la izquierda asoma otro signo
+160	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+161	doble	media	hueco pequeño entre dos líneas en el centro y cola fina; mancha clara a la izquierda
+162	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+163	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+164	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+165	doble	alta	dos líneas finas con hueco claro y cola fina
+166	doble	alta	dos líneas con hueco claro y cola fina
+167	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+168	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+169	sencillo	alta	línea única; tinta gruesa en todo el recorte, sin hueco
+170	sencillo	baja	gancho de una línea con raya horizontal y base emborronada; forma rara de 5
+171	otro	alta	signo en forma de x o de curvas cruzadas por una raya; la S del borde izquierdo es de una línea
+172	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+173	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos
+174	sencillo	media	línea única algo borrosa; sin hueco visible
+175	sencillo	alta	una sola línea, sin hueco; grosor como el de los vecinos

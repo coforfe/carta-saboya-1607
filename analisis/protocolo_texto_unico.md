@@ -51,3 +51,18 @@ Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 2
   **Aviso:** la idea salió de mirar unos ocho de los «$» de la copia B en su contexto («que gast§r no seria», «particul§r», «y §fecionados»). No es a ciegas; la
   clasificación por la forma, sí.
 - La predicción 3 (el 5 vale «e» o «p») se mide sobre los 5 sencillos.
+
+## Segundo añadido (escrito tras el juicio de los lectores 1 y 2, antes de clasificar «6, b, v» y de medir)
+
+- **Juicio:** controles 24/24 los dos lectores; coinciden en 152 de 161. Las S dobles: los dos señalan los mismos 19 signos de 175, sin un desacuerdo.
+- **Quedan 21 sitios** sin mayoría o con «ninguna»: casi siempre los dos ven un signo que ninguna copia recogió. En vez del tercer lector previsto, que solo
+  podría elegir entre a) y b), dos lectores nuevos dicen qué signos ven con una cartilla numerada de muestras. Si coinciden, eso queda; si no, y uno de los
+  dos coincide con el lector 1 o 2, queda eso; si no, la copia B, como dudoso.
+- **6, b, v.** Dos lectores ordenan a ciegas por su forma todos los signos que la copia A llama 6, b o v. Queda la clase en que coincidan; si no, la de la copia A.
+- **Predicción 5.** Los signos «b» de la copia A que tengan forma de v no valen «u», como dice la tabla sellada, sino **«i/y»**, como la v. De todas las letras, la «i» es
+  la que da mejor naturalidad en ellos. La refuta quedar fuera de las tres primeras.
+- **Predicción 6.** La raya encima **dobla la letra**: ♀ con raya = «ll» y Ω con raya = «ss». Entre todas las letras, sencillas y dobles (36 valores), «ll» y «ss» quedan
+  las primeras. La refuta quedar fuera de las tres primeras.
+- **Aviso.** Las dos ideas salen de mirar los sitios en su contexto («partbcular», «serubcuo», «entre eFos», «a eFos los que tienen»): no son a ciegas. Las clases de forma, sí.
+- La tabla sellada `tabla_1607.py` no se toca. Si se cumplen, los valores nuevos van en una tabla aparte (`tabla_1607_v2.py`), y con ella se vuelve a medir.
+  Eso es edición, no una prueba nueva de la clave: ya no queda texto apartado.
