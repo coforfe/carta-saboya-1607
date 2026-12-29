@@ -1,0 +1,37 @@
+n	gancho	doble	seguridad	motivo
+1	no	no	media	línea simple gruesa; cabeza cargada de tinta; cola corta como la mayoría
+2	sí	sí	alta	dos trazos separados en el cuerpo, con hueco claro; la cola se curva a la izquierda y acaba en un piececito
+3	no	no	alta	línea simple y fina; cola recta en diagonal
+4	no	no	alta	línea simple; cola corta
+5	no	no	media	trazo muy grueso, sin hueco visible; cola corta
+6	no	no	media	línea simple, tenue; cola corta
+7	no	no	media	no es S: forma de x o lambda con un pequeño signo encima; línea simple; el brazo inferior izquierdo es recto
+8	no	no	alta	línea simple; cola recta en diagonal
+9	no	no	media	línea simple; lo toca por la izquierda el trazo horizontal del vecino
+10	sí	sí	alta	S hueca de dos líneas paralelas con hueco claro; cola fina, larga y curva hacia la izquierda
+11	no	no	alta	línea simple; cola algo larga pero recta
+12	no	no	media	línea simple, tenue y borrosa; cola corta
+13	no	no	alta	línea simple; cola corta (a la izquierda hay otro signo igual)
+14	no	no	alta	línea simple y fina; cola corta
+15	no	no	alta	línea simple; cola recta en diagonal
+16	no	dudoso	baja	borroso; la mitad inferior parece engrosada o cerrada, quizá solo por la tinta; cola corta
+17	no	no	alta	línea simple; cola recta en diagonal
+18	no	no	alta	línea simple y fina; cola corta
+19	no	no	alta	línea simple; cola recta en diagonal
+20	sí	sí	media	cuerpo muy ancho, casi relleno de tinta, con un hueco claro en la parte baja; cola fina y curva a la izquierda
+21	no	no	alta	línea simple gruesa; cola corta
+22	no	no	media	línea simple; cabeza muy curvada y cola más larga que la mayoría, pero recta y sin vuelta
+23	no	no	media	línea simple, borrosa; cola en diagonal
+24	no	dudoso	baja	en el centro se ven dos líneas paralelas con hueco, pero se cruza con otro trazo a la izquierda; cola recta hacia abajo a la derecha
+25	no	no	alta	línea simple; cola corta
+26	sí	sí	media	cuerpo ancho con interior gris uniforme, como S hueca rellena; cola fina y curva a la izquierda
+27	no	no	alta	línea simple; cola corta
+28	no	no	media	línea simple, borrosa; cola corta casi vertical
+29	no	no	media	línea simple muy fina; cabeza en bucle abierto; cola corta
+30	no	no	media	línea simple; forma distinta: sale un trazo horizontal largo a la derecha y la cola baja casi vertical
+31	no	no	alta	línea simple; cola corta
+32	no	no	media	línea simple, tenue; pegado a otro signo parecido a la derecha, que no es su segunda línea
+33	no	no	alta	línea simple; cola corta
+34	no	no	media	línea simple gruesa; cabeza cargada de tinta; cola corta
+35	no	no	media	línea simple; el final de la cola toca una mancha gris
+36	no	no	alta	línea simple; cola corta

@@ -88,6 +88,17 @@ def ganchos(AL, S):
     (R / "resultados/juicio_ganchos_clave.json").write_text(json.dumps([dict(n=n + 1, id=f"{k}:{i}", copia_A=g) for n, ((k, i), g) in enumerate(Q)]) + "\n", encoding="utf-8")
 
 
+def dobles(S):
+    """Predicción 4: todos los signos que la copia A llama 5 o S, en orden sorteado (uno por lector), para decir cuáles son de trazo doble."""
+    A = v1(); Q = [(k, i) for k in sorted(A) for i, g in enumerate(A[k]) if g in "5S" and len(g) == 1]; lec = int(sys.argv[4]); random.Random(20360030 + lec).shuffle(Q); D = Path(sys.argv[3]); D.mkdir(parents=True, exist_ok=True)
+    for h in range(0, len(Q), 18):
+        im = Image.new("L", (6 * 255, 3 * 330), 255); d = ImageDraw.Draw(im)
+        for z, (k, i) in enumerate(Q[h:h + 18]):
+            x0, x1, y, _ = S[k][i]; cx = (x0 + x1) // 2; c = FOTO[k[0]].crop((cx - 20, y - 26, cx + 20, y + 22)).resize((240, 288), Image.LANCZOS); im.paste(c, (z % 6 * 255 + 6, z // 6 * 330 + 34)); d.text((z % 6 * 255 + 8, z // 6 * 330 + 4), str(h + z + 1), fill=0, font=F)
+        im.save(D / f"dobles_{h // 18 + 1:02d}.png")
+    (R / f"resultados/juicio_dobles_clave_lector{lec}.json").write_text(json.dumps([dict(n=n + 1, id=f"{k}:{i}") for n, (k, i) in enumerate(Q)]) + "\n", encoding="utf-8"); print(len(Q))
+
+
 def main():
     AL, S = alinear(), situ(); M = muestras(AL, S); P = preguntas(AL)
     if sys.argv[2] == "muestras":
@@ -95,6 +106,7 @@ def main():
         for n, g in enumerate(gs): o = dibuja_opcion([g], M); im.paste(o, (n % 14 * 105, n // 14 * 410 + 30)); d.text((n % 14 * 105 + 20, n // 14 * 410), g, fill=0, font=F)
         im.save(sys.argv[3]); print(len(P), sum(p["tipo"] == "control" for p in P)); return
     if sys.argv[2] == "ganchos": return ganchos(AL, S)
+    if sys.argv[2] == "dobles": return dobles(S)
     D = Path(sys.argv[3]); D.mkdir(parents=True, exist_ok=True); lec = int(sys.argv[4]); rng = random.Random(20360010 + lec)
     if len(sys.argv) > 5: solo = set(Path(sys.argv[5]).read_text().split()); P = [p for p in P if p["id"] in solo or p["tipo"] == "control" and rng.random() < .3]
     rng.shuffle(P); K = []

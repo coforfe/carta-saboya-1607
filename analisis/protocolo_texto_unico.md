@@ -39,3 +39,15 @@ Antes: copia A, −1,149 y 32,3 %; copia B, −1,014 y 42,8 %.
 ## Límites conocidos
 
 Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 25 píxeles por signo. Es la copia de un cronista, no el original.
+
+## Añadido el mismo día: el 5 sencillo y el doble (escrito antes de clasificarlos y de medir)
+
+- **Resultado de la predicción 2:** se cumple. El lector solo señaló 2 de las 6 «s con gancho» de la copia A. A cambio vio otra clase, sin que se le
+  dijera nada: una S de trazo **doble** (§). La copia B ya la había separado con el nombre «$», y al comparar las copias se juntó con el 5 por error nuestro.
+- **Qué se hace.** Se recortan todos los signos que la copia A llama 5 o S. Dos lectores que no ven la clave, ni los renglones, ni qué dijo cada copia
+  dicen cuáles son dobles. Cuenta como doble lo que digan los dos; con uno solo, dudoso (se trata como sencillo).
+- **Predicción 4.** La § no vale «e», sino **«a»**: de todas las letras, la «a» es la que da mejor naturalidad con las dobles, en los dos folios juntos.
+  La refuta quedar fuera de las tres primeras.
+  **Aviso:** la idea salió de mirar unos ocho de los «$» de la copia B en su contexto («que gast§r no seria», «particul§r», «y §fecionados»). No es a ciegas; la
+  clasificación por la forma, sí.
+- La predicción 3 (el 5 vale «e» o «p») se mide sobre los 5 sencillos.
