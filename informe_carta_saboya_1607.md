@@ -48,6 +48,27 @@ frente al 5 (e): el segundo lector no las separó, así que hay al menos cuatro 
 
 **Límite.** Los dos lectores son sesiones de IA. El tramo tachado de r02 y los signos repasados quedan dudosos en las dos copias.
 
+### Texto único de las dos copias (2026-12-29; edición, con ocho previsiones escritas antes de medir)
+
+- **Scripts:** `analisis/situar_signos.py`, `juicio_texto_unico.py`, `juicio_texto_unico_2.py`, `juicio_horquilla.py`, `texto_unico.py`, `medir_texto_unico.py`, `medir_letras_que_faltan.py`, `medir_aumenta.py`, `edicion_v2.py`, `comparar_lecturas.py`
+- **Semilla:** 20360008 en `medir_aumenta.py`; las hojas de los lectores, con las semillas que llevan sus scripts
+- **Orden:** `python3 -I analisis/texto_unico.py . escribir`; `medir_texto_unico.py . antes` y `... despues`; `medir_letras_que_faltan.py .`; `medir_aumenta.py .`; `edicion_v2.py .`
+- **Resultados:** `resultados/transcripcion_v3_unica.txt`, `juicio_*`, `medida_*`, `edicion_v2.txt`, `edicion_v2_correcciones.tsv`, `lectura_independiente_v1.txt`, `comparar_lecturas.txt`
+- **Previsiones:** `analisis/protocolo_texto_unico.md`, con sus añadidos; cada una, en un commit anterior a su medida
+
+**Antes de mirar.** Lo pidió Dan Bourdeau en el aviso 4274: un solo texto, mirando la foto solo donde las copias difieren. Previsión principal: en el f. 299v, naturalidad de -1,014 o mejor y 42,8 % o más de letras en palabras (la mejor copia).
+
+**Resultado.** -0,988 y 46,9 %: se cumple. En el f. 299r, -1,044 y 39,9 % (copia A: -1,078 y 41,0 %; copia B: -1,156 y 35,7 %): mejora la naturalidad, no las palabras. Las otras siete previsiones: se cumplen la 2, 3, 4, 5 y 8;
+la 6, a medias («ss» queda segunda tras «s»); la 7, en dos de tres (la Ω no es la que más gana con «j»: queda cuarta).
+
+**Lectura.** Con la clave v2, 861 de 892 signos del f. 299r y 460 de 475 del f. 299v dan la letra que pide la palabra. En palabras enteras sin corchetes: 713 de 907 letras (78,6 %) y 394 de 485 (81,2 %). Un lector que solo recibió las letras
+de la clave difería en seis sitios; se adoptaron tres de los suyos (r06, y dos en r12). Propuso por su cuenta que *aumenta* es «que», *Jusepe* el rey y *azer* el rey de Francia.
+
+**Límite.** No es una prueba con texto apartado. Las previsiones 3 a 8 salieron de leer el contexto. Dos signos valen dos letras, y eso da margen. Todos los lectores son modelos de Claude.
+
+**Comprobación externa.** Pastor, *Historia de los papas* (edición inglesa en línea, vista el 2026-12-29): en la primavera de 1605 Gondi y Carlos de Lorena estaban en Francia; Colonna, Guevara, Sandoval, Zapata y Ginnasi, en España; Aldobrandini proponía
+a Ginnasi a los españoles. No se usó para la lectura: se buscó después (aunque un modelo de lenguaje puede conocer esa historia).
+
 ## Decisiones
 
 - Las palabras en claro intercaladas se dejan fuera del cálculo y se ponen en cursiva en la lectura.
@@ -56,5 +77,6 @@ frente al 5 (e): el segundo lector no las separó, así que hay al menos cuatro 
 ## Pendiente
 
 - Revisión por una persona experta.
-- Una lectura humana de los signos dudosos (q/f, #/t, 4/D, 6/b, s con gancho); la segunda copia a ciegas ya está hecha (2026-12-28).
+- Una lectura humana de los signos dudosos. La segunda copia a ciegas (2026-12-28) y el texto único (2026-12-29) ya están hechos.
+- Explicar *ple*, el trozo de r02-r03 y el signo suelto al final de r18.
 - Comparar con la cifra de Saboya de 1606 (Tomokiyo, *Cryptiana*).

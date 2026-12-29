@@ -1,0 +1,5 @@
+f. 299r: 907 letras nuestras, 907 del otro lector, 907 iguales (100.0 %)
+f. 299v: 485 letras nuestras, 485 del otro lector, 483 iguales (99.6 %)
+   nuestra: iqueesta[]nuiejoqu   |   la otra: iqueesta[ta]nuiejoqu
+   nuestra: unasilla[i]losdeita   |   la otra: unasilla[]losdeita
+   nuestra: oresoque[r]riaiofue   |   la otra: oresoque[]riaiofue

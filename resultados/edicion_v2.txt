@@ -1,0 +1,45 @@
+# Lectura cotejada signo a signo (analisis/edicion_v2.py). Letra limpia: la da la clave v2 en ese sitio. [ ]: la ponemos nosotros (el signo dice otra cosa o falta).
+# { }: palabra en claro entre los signos. ·: signo que no entendemos. _: la palabra sigue en el renglón siguiente. Se conserva la grafía; u/v, i/y, ñ y ç son nuestras.
+r01  no se traten l_
+r02  os negocios como se ha hech_
+r03  [o] ·· has[t]a [a]gora pues si este papa falta no s[e] mira
+r04  sino a hacer uno de los tres que son Serafino Ver_
+r05  ona y Baronyo q[u]e son los mas confidentes de l[a] pa_
+r06  rte contraria de la de {Jusepe} como [e]s d[e] seguro d[e]l d[i]cho
+r07  marques entendera el cardena[l] Aldob[r]andin_
+r08  [o] esta en la cama con calentura continua y muy pe[l]_
+r09  ig[r]oso creo yo de pena y de congo[x]a de las cosas pa_
+r10  sa[d]as el suplica a {Jusepe} de perdona[r]le si no le a pod_
+r11  i[do] dar entera y particular cuenta de todo lo s[u]_
+r12  cedid[o] pue[s] su grave enfermedad lo a estorbad[o] y que n_
+r13  o de[x]o siempre de asegur[ar] [a] {Jusepe} {quan} deseos[o] es de
+r14  ser[v]irle como no sea estorbado ni engañado
+r15  como el presupone de sus min[i]stros la [p]ruden_
+r16  cia de VM es tal que mira[r]a por el bien general de la
+r17  cristiandad y particular de su servicio y reyn[o]_
+r18  s y de todos sus criados · {no queriendo detener más este correo}
+r19  {solo diré que} en los ya propuestos a {Jusepe} creaturas de A_
+r20  ldobrandino abra facili[d]ad en hacer uno dellos si l_
+r21  os cardenales sus vasallos y afecionados l[e] ayuda_
+r22  ran en ello si el c[a]rdenal Gimnasio {a cuenta} a pasad_
+r23  o por aqui y fue nuncio fuese confidente q[ue] creo q_
+r24  ue Aldobrandino vendra mas en el que en ninguno y si
+r25  {Jusepe} sera servido embiar aun los cardenales que qued_
+v01  an en España {aumenta} son d[e] m[u]cha ca[b]eça prudencia y t_
+v02  ienen hacienda que gastar no seria que de grandissi_
+v03  mo servicio a {Jusepe} pues [v]emos {aumenta} {azer} no a de[x]_
+v04  ado solo que Gondi que es tan vie[j]o que
+v05  no se puede menear de una silla y los de Ytalia
+v06  tienen entre ellos tantos inter[e]ses y facion_
+v07  es {aumenta} si no son de los Alemanes y Oria
+v08  {ple} pienso que ay poco {aumenta} fiar y por eso que_
+v09  [rr]ia yo {aumenta} fuessen tantos los criado[s] de {Jusepe}
+v10  que de si solos hiciesen una pa[r]te tan [g]a[l]l[a]rda
+v11  {aumenta} añadiendose a ellos los que tien[e]n obl_
+v12  [ig]acion de ser parciales suyos o los mal conten_
+v13  tos de otras faciones pudiesen escluir y ayudar
+v14  a los que pareciese me[j]or y fuese de [g]usto de {Jusepe}
+
+# Cuentas
+# 299r: {"signos": 892, "bien": 861, "cambia": 23, "falta": 16, "sobra": 5, "ilegible": 3, "por_ciento_signos_que_lee_la_clave": 96.5, "palabras": 214, "palabras_enteras_sin_corchetes": 179, "letras": 907, "letras_en_palabras_enteras": 713, "por_ciento_letras_en_palabras_enteras": 78.6}
+# 299v: {"signos": 475, "bien": 460, "cambia": 13, "falta": 6, "sobra": 2, "ilegible": 0, "por_ciento_signos_que_lee_la_clave": 96.8, "palabras": 115, "palabras_enteras_sin_corchetes": 100, "letras": 485, "letras_en_palabras_enteras": 394, "por_ciento_letras_en_palabras_enteras": 81.2}

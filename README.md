@@ -4,13 +4,13 @@
 
 **Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1605).
 
-> **Status: the key has been found and tested; the first folio reads almost in full, the second only in fragments.** The key was drawn from the first folio and tested on the second, set aside beforehand. The work still needs review by an expert. [Here is the reading](lectura_carta_saboya_1607.en.md).
+> **Status: the key has been found and tested; both folios read almost in full.** The key was drawn from the first folio and tested on the second, set aside beforehand; it was then corrected with a single text made from two copies. The work still needs review by an expert. [Here is the reading](lectura_carta_saboya_1607.en.md).
 
 **Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-the-letter-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 26 December 2026.*
+*Last updated: 29 December 2026.*
 
 In April 1607 Duke Charles Emmanuel of Savoy wrote from Rivoli to his brother-in-law Philip III. The sensitive part is in cipher. We know it from a chronicler's copy kept at the Biblioteca Nacional de España (Mss/1492, f. 299). We looked for earlier readings and found none, without exhausting the search; archives and printed editions have not been checked.
 
@@ -18,18 +18,19 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 
 ![A sheet with a few lines in Spanish and, below, twenty-five lines of signs](docs/img/carta_en_cifra.jpg)
 
-*Folio 299r. The box marks line 7: “[Cardinal Aldobrandini] is in bed with a continuous fever”. Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, with the mark added.*
+*Folio 299r. The box marks line 8: “[Cardinal Aldobrandini] is in bed with a continuous fever”. Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, with the mark added.*
 
 ### What we know
 
-- **What it is about.** The next conclave. The pope has been very ill. The duke warns that Serafino, Verona and Baronio are trusted by the party opposed to the king, reports that Aldobrandini is in bed with a fever, and puts forward Cardinal Ginnasi, a former nuncio in Spain.
-- **The system:** one sign per letter, with two or three signs for the commonest letters, and words in clear interspersed that look like code names.
+- **What it is about.** The next conclave. The pope has been very ill. The duke warns that Serafino, Verona and Baronio are trusted by the party opposed to the king, reports that Aldobrandini is in bed with a fever, and puts forward Cardinal Ginnasi, a former nuncio in Spain. He asks the king to send to Rome the cardinals who remain in Spain, so as to be able to exclude some and help others.
+- **The system:** one sign per letter, with two or three signs for the commonest letters, two signs that stand for two letters, and agreed words written in clear. One of them, *aumenta*, means “que” (that, who).
 - **The key works on text that was not used to make it** (test 1): on the second folio every sign has a value and the Spanish is far better than with 1,000 shuffled keys.
+- **Almost the whole letter reads:** words with nothing corrected hold 79% of the letters of the first folio and 81% of those of the second.
 
 ### What we do not know
 
-- **Most of the second folio.** Only scattered phrases make sense.
-- **What** *Jusepe*, *aumenta*, *a cuenta* and the other words in clear mean. *Jusepe* seems to be the king (inferred).
+- **A short passage** between lines 2 and 3 of the first folio, struck out and confused.
+- **What** *ple* means and, for certain, *azer* and *a cuenta*. *Jusepe* seems to be the king of Spain and *azer* the king of France (inferred).
 - **How many mistakes the chronicler made** in copying signs he did not understand.
 
 It is a sister project of the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530), the [Count of Nieva's paper of 1536](https://github.com/coforfe/carta-nieva-1536), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573), the 1575 letters from [Paris](https://github.com/coforfe/carta-paris-1575) and the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Laxenburg of 1632](https://github.com/coforfe/carta-laxenburg-1632), the [Cardinal of Aragón's cipher](https://github.com/coforfe/cartas-aragon-1675) and the London letters of [1624](https://github.com/coforfe/carta-londres-1624) and [1687](https://github.com/coforfe/carta-londres-1687).
@@ -37,7 +38,7 @@ It is a sister project of the [letters of Charles V of 1530](https://github.com/
 <!-- contexto -->
 ## Historical context and people
 
-**On the year.** This page dates the letter 1607, as the end of the copy seems to read. The context below assumes it is from 1605, which we think more likely (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year.
+**On the year.** This page dates the letter 1607, as the end of the copy seems to read. The context below assumes it is from 1605, which we think more likely (inferred): the heading of the same copy seems to say 1605; the letter speaks of the “last conclave”; Cardinal Valier died in May 1606, and Villena left the embassy in Rome that same year. The letter also says that only Cardinal Gondi is left in France and that others are still in Spain, as [Pastor's history](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html) tells of the spring of 1605.
 
 **Why it was written.** In the spring of 1605 there were two conclaves in a row. The first elected Leo XI against Spain's wishes. The new pope fell ill within days and died on 27 April, one day before the date of this letter.
 
@@ -60,7 +61,7 @@ It is a sister project of the [letters of Charles V of 1530](https://github.com/
 
 - *Writer:* **[Charles Emmanuel I](https://en.wikipedia.org/wiki/Charles_Emmanuel_I)**, Duke of Savoy, married to a sister of Philip III.
 - *Recipient:* **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
-- *Mentioned:* the cardinals **[Serafino](https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali)** (Olivier-Razali), **[Verona](https://en.wikipedia.org/wiki/Agostino_Valier)** (Agostino Valier) and **[Baronio](https://en.wikipedia.org/wiki/Caesar_Baronius)**, whom the duke sees as opponents; **[Pietro Aldobrandini](https://en.wikipedia.org/wiki/Pietro_Aldobrandini)**, head of a large group of cardinals; **[Domenico Ginnasi](https://en.wikipedia.org/wiki/Domenico_Ginnasi)**, the one he proposes; and the **[Marquis of Villena](https://en.wikipedia.org/wiki/Juan_Fernandez_Pacheco,_5th_Duke_of_Escalona)**, ambassador in Rome. *Jusepe* seems to be a code name for the king.
+- *Mentioned:* the cardinals **[Serafino](https://en.wikipedia.org/wiki/S%C3%A9raphin_Olivier-Razali)** (Olivier-Razali), **[Verona](https://en.wikipedia.org/wiki/Agostino_Valier)** (Agostino Valier) and **[Baronio](https://en.wikipedia.org/wiki/Caesar_Baronius)**, whom the duke sees as opponents; **[Pietro Aldobrandini](https://en.wikipedia.org/wiki/Pietro_Aldobrandini)**, head of a large group of cardinals; **[Domenico Ginnasi](https://en.wikipedia.org/wiki/Domenico_Ginnasi)**, the one he proposes; **[Pierre de Gondi](https://en.wikipedia.org/wiki/Pierre_de_Gondi)**, the Frenchman “so old”; **[Giannettino Doria](https://en.wikipedia.org/wiki/Giovanni_Doria_%28bishop%29)**, on the Spanish side (inferred); and the **[Marquis of Villena](https://en.wikipedia.org/wiki/Juan_Fernandez_Pacheco,_5th_Duke_of_Escalona)**, ambassador in Rome. *Jusepe* seems to be a code name for the king, and *azer* for the king of France.
 
 *Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
 
@@ -81,55 +82,70 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 
 ## What the letter says, in Spanish and English
 
-The spelling of the copy is kept; punctuation, capitals and accents are ours. “[ ]” corrects a slip or supplies what is missing; “[…]” is what makes no sense. In italics, the words given in clear. Read by a Claude model, without expert review.
+The spelling of the copy is kept; punctuation, capitals and accents are ours. Between “[ ]”, the letters we supply because the sign is missing or says something else; “[…]” is what makes no sense; “‖”, the change of folio. In italics, the words given in clear; in parentheses, what we think they mean. Read by a Claude model, without expert review.
 
 <!-- texto -->
 | Spanish | English |
 |:---|:---|
-| No se traten los negocios como se […] [un trozo tachado y un renglón confuso] […], si no a eecer [hacer] uno de los tres que son Serafino, Verona y Baronio, qre [que] son los más confidentes de le a re e [de la parte] contraria de la de [a la de] *Jusepe*, como […] marqués entenderá. | Let the business not be handled as […] [a passage struck out and a confused line] […], unless it is to make one of the three, who are Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as […] the marquis will understand. |
-| Er [El] cardenaq [cardenal] Aldobrandin[o] está en le [la] cama con calentura continua y muy […]; creo yo de [p]ena i de congoca [congoja] de las cosas […] *Jusepe* de eerdonaele [perdonarle], si no le […]. Yo ar[é] entera y particular cuenta de todo lo sicedideue [sucedido de] su grave enfermedad. Lo a estorbado […] *Jusepe*, *quan* deseos mes de serrurfe (?), como no sea estorbado ni engenado [engañado], como el […] de sus minustros, lruden cua [prudencia] de […] el bien general de la cristiandad y particuler [particular] de su servicio i reinos i de todo[s] sus criados. | Cardinal Aldobrandino is in bed with a continuous fever and very […]; I believe from grief and distress over things […] *Jusepe*, to forgive him, if he does not […]. I shall give a full and detailed account of everything that happened in his grave illness. It has been hindered […] *Jusepe*, how eager I am to serve him (?), provided he is not hindered or deceived, as the […] of his ministers […] prudence of […] for the general good of Christendom and the particular good of his service and kingdoms and of all his servants. |
-| [No queriendo detener más este correo, solo diré que] en los ya propuestos a *Jusepe*, creaturas de Aldobrandino, abrá fácil […] de [h]acer uno de los […] cardenale[s]; sus vasalos y efecionados [aficionados] la [a]iudarán. En el […] si el cardenal Gimnasio *a cuenta* […] eora quiu fue nuncio [ahora aquí fue nuncio (?)], fuese confidente; q [y] creo que e el Dobranadino [el Aldobrandino] vendrá más en él que en [n]inguno. Y si *Jusepe* será servido [de] embiar a un los cardenales que qred [pued…] | [Not wishing to hold this courier any longer, I shall only say that] among those already put forward to *Jusepe*, creatures of Aldobrandino, it will be easy […] to make one of the […] cardinals; his vassals and supporters will help in it. In the […] if Cardinal Ginnasi *a cuenta* […], who was nuncio here (?), were trusted; and I believe Aldobrandino will agree to him more than to anyone. And if *Jusepe* is pleased to send to […] the cardinals that he can […] |
-| Del f. 299v solo se entienden frases sueltas: «tienen entre los tantos intereses y ración […]», «[…] si no son de los alemanes […]», «[…] añadiendo […]», «[…] de otras facciones […]» y «[…] y fuese […]». | Of f. 299v only scattered phrases make sense: “they have among so many interests and ration […]”, “[…] if they are not of the Germans […]”, “[…] adding […]”, “[…] of other factions […]” and “[…] and were […]”. |
+| No se traten los negocios como se ha hech[o] […] has[t]a [a]gora, pues, si este papa falta, no s[e] mira sino a hacer uno de los tres, que son Serafino, Verona y Baronyo, q[u]e son los más confidentes de l[a] parte contraria de la de *Jusepe*, como [e]s d[e] seguro. | Let business not be handled as it has been […] until now, for if this pope is lost, all eyes are on making one of the three pope: Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as is certain. |
+| D[e]l d[i]cho marqués entenderá [que] el cardena[l] Aldob[r]andin[o] está en la cama con calentura continua y muy pe[l]ig[r]oso, creo yo de pena y de congo[x]a de las cosas pasa[d]as. Él suplica a *Jusepe* de perdona[r]le si no le a podi[do] dar entera y particular cuenta de todo lo s[u]cedid[o], pue[s] su grave enfermedad lo a estorbad[o], y que no de[x]ó siempre de asegur[ar] [a] *Jusepe* *quan* deseos[o] es de ser[v]irle, como no sea estorbado ni engañado, como él presupone de sus min[i]stros. La [p]rudencia de V. M. es tal que mira[r]á por el bien general de la cristiandad y particular de su servicio y reyn[o]s y de todos sus criados. | From the said marquis you will learn [that] Cardinal Aldobrandino is in bed with a continuous fever and in great danger, I believe from grief and distress over what has happened. He begs *Jusepe* to forgive him if he has not been able to give a full and detailed account of all that took place, since his grave illness prevented it, and [says] that he never ceased to assure *Jusepe* *how* eager he is to serve him, provided he is not hindered or deceived, as he supposes of his ministers. Your Majesty's prudence is such that it will look to the general good of Christendom and to the particular good of your service and kingdoms and of all your servants. |
+| *[En claro: no queriendo detener más este correo, solo diré que]* en los ya propuestos a *Jusepe*, creaturas de Aldobrandino, abrá facili[d]ad en hacer uno dellos, si los cardenales sus vasallos y afecionados l[e] ayudaran en ello; si el c[a]rdenal Gimnasio, *a cuenta* (¿que?) a pasado por aquí y fue nuncio, fuese confidente, q[ue] creo que Aldobrandino vendrá más en él que en ninguno. | *[In clear: Not wishing to hold this courier any longer, I shall only say that]* among those already put forward to *Jusepe*, creatures of Aldobrandino, it will be easy to make one of them pope, if the cardinals who are his vassals and supporters helped him in it, and if Cardinal Ginnasi, *who* (?) has passed through here and was nuncio, were trusted; for I believe Aldobrandino will agree to him sooner than to anyone. |
+| Y si *Jusepe* será servido embiar aun los cardenales que qued‖an en España, *aumenta* (que) son d[e] m[u]cha ca[b]eça, prudencia, y tienen hacienda que gastar, no sería que de grandíssimo servicio a *Jusepe*; pues [v]emos *aumenta* (que) *azer* (¿el rey de Francia?) no a de[x]ado solo que Gondi, que es tan vie[j]o que no se puede menear de una silla. | And if *Jusepe* is pleased to send also the cardinals who remain ‖ in Spain, *who* are men of great judgement and prudence and have wealth to spend, it could only be of the greatest service to *Jusepe*; for we see *that* *azer* (the king of France?) has left behind only Gondi, who is so old that he cannot stir from a chair. |
+| Y los de Ytalia tienen entre ellos tantos inter[e]ses y faciones, *aumenta* (que), si no son de los Alemanes y Oria, *ple* (?), pienso que ay poco *aumenta* (que) fiar. Y por eso que[rr]ía yo *aumenta* (que) fuessen tantos los criado[s] de *Jusepe*, que de sí solos hiciesen una pa[r]te tan [g]a[l]l[a]rda, *aumenta* (que), añadiéndose a ellos los que tien[e]n obl[ig]ación de ser parciales suyos, o los mal contentos de otras faciones, pudiesen escluir, y ayudar a los que pareciese me[j]or y fuese de [g]usto de *Jusepe*. | And those of Italy have so many interests and factions among them *that*, unless they belong to the Germans and Oria, *ple* (?), I think there is little *that* one can trust. And so I would wish *that* the servants of *Jusepe* were so many that by themselves they made up a party so gallant *that*, joined by those who are bound to be his partisans, or by the malcontents of other factions, they could exclude, and could help those who seemed best and were to *Jusepe*'s liking. |
 | **Sin cifra.** Al principio, sin cifra, la carta dice que el correo lo despacha el marqués de Villena y habla de la peligrosa enfermedad del papa. Al final, también sin cifra, el duque pide perdón por hablar de esta materia, tan contraria a su profesión, y dice que solo le mueve el celo de servir al rey. Fecha: «en Ribol a 28 de abril 1607». | **In clear.** At the beginning, in clear, the letter says that the courier is sent by the Marquis of Villena and speaks of the pope's dangerous illness. At the end, also in clear, the duke asks pardon for speaking on this matter, so alien to his profession, and says he is moved only by zeal to serve the king. Date: “at Ribol, 28 April 1607”. |
 
 <!-- /texto -->
 
-With the doubts and who is who: [reading in English](lectura_carta_saboya_1607.en.md) · [in Spanish](lectura_carta_saboya_1607.md). What the key gives, untouched: [`resultados/edicion_v1.txt`](resultados/edicion_v1.txt).
+With the doubts and who is who: [reading in English](lectura_carta_saboya_1607.en.md) · [in Spanish](lectura_carta_saboya_1607.md). Line by line, with what we corrected at each sign: [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt).
 
 <!-- clave -->
 ## The key and the cipher system
 
-**What system it is.** A **letter substitution with homophones**: each letter is written with a sign, and several (a, e, l, n, o, r, s, u) with two or three different signs, so that their repetition shows less. Words run on without spaces. Among the signs there are words in clear that do not belong to the sentence (“Jusepe”, “aumenta”, “a cuenta”, “azer”, “ples”, “quan”); several look like code names, and “Jusepe” seems to be the king (inferred: “the party opposed to that of Jusepe”, “if Jusepe is pleased”).
+**What system it is.** A **letter substitution with homophones**: each letter is written with a sign, and several with two or more different signs, so that their repetition shows less. Words run on without spaces. A bar on top seems to double the letter (ll, ss, nn). Two signs stand for two letters: the 5 is “e” or “p”, and the 4 is “e” or “h”; the word tells which. Among the signs there are **agreed words**, written in clear, that stand for something else.
 
-**What the key is.** We have not found it written down: it was **reconstructed** from the text itself. There is no h, j, ñ, x or z, which do not occur; the h seems to be left out (“aré”, “acer”).
+**What the key is.** We have not found it written down: it was **reconstructed** from the text itself. We have seen no separate sign for x, j, z or ç.
 
 | Letter | Is written | Times |
 |:---:|:---|:---:|
-| **a** | an x with a stroke (ж); a lozenge with a tail (◊) | 156 |
+| **a** | an x with a stroke (ж); a lozenge with a tail (◊); an s with a double stroke (§) | 155 |
 | **b** | a Λ | 10 |
-| **c** | an 8 | 54 |
-| **d** | a cross | 82 |
-| **e** | a 5; a 4; a triangle | 250 |
+| **c** | an 8 | 53 |
+| **d** | a cross | 83 |
+| **e** | a 5 (a long thin s); a triangle; a 4 | 191 |
 | **f** | a ℘ | 14 |
 | **g** | a 3 | 14 |
-| **i** | an n with a long first stroke | 76 |
-| **l** | a ♀; a ♀ with a bar | 48 |
-| **m** | a > | 25 |
-| **n** | a circle with a cross (♂); the same, with a bar | 109 |
-| **o** | “14”; a ⊐ | 133 |
-| **p** | an s with a hook below | 6 |
-| **q** | an x with a ring above | 23 |
-| **r** | a hash (#); a y | 88 |
-| **s** | an Ω; an Ω with a bar | 126 |
-| **t** | two strokes between dots (·//·) | 42 |
-| **u** | a 6; a small 6 with a tail; a two-stroke hash (ᵗᵗ) | 84 |
-| **y** | a v | 21 |
+| **h** | a 4 | 10 |
+| **i** | an n with a long first stroke; a v; a doubtful 6 | 105 |
+| **l** | a ♀; a circle with a tail* | 54 |
+| **ll** | a ♀ with a bar | 6 |
+| **m** | a > | 24 |
+| **n** | a circle with a cross (♂); an open circle with a long bar* | 106 |
+| **nn** | a circle with a cross and a bar on top* | 1 |
+| **o** | “14”; a ⊐ | 129 |
+| **p** | a 5 (a long thin s) | 32 |
+| **q** | an x with a ring above | 21 |
+| **r** | a hash (#); a y | 79 |
+| **s** | an Ω | 116 |
+| **ss** | an Ω with a bar | 6 |
+| **t** | two strokes between dots (·//·); a fork with two feet* | 44 |
+| **u** | a 6; a two-stroke hash (ᵗᵗ); a doubtful 6 | 68 |
 
-Both folios are counted. The signs are small and alike (the 5, the hooked s and the 4; the two hashes), and the copy is by a chronicler who perhaps did not understand them: some signs are likely miscopied, or misread by us.
+Both folios are counted, from the single text of the two copies: 1367 signs. In 46 the sign does not give the letter the word needs, and others are missing: those are the brackets in the reading. With an asterisk, signs used once, twice or three times: their value is inferred.
 
-![A line of cipher and, below it, what the key gives: is in bed with a continuous fever](docs/img/linea.jpg)
+**The agreed words**
 
-*Line 7 of f. 299r: “[is] in bed with a continuous fever and ver[y]…”. Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, with the reading added.*
+| Word | Times | What we think it means | How we know |
+|:---:|:---:|:---|:---|
+| *aumenta* | 6 | “que” (that, who) | measured: the best fit in all six places, among 768 common words |
+| *a cuenta* | 1 | “que”; perhaps “aumenta” miscopied | inferred |
+| *Jusepe* | 8 | the king of Spain (“Your Majesty”) | inferred: “if Jusepe is pleased”, “the servants of Jusepe” |
+| *azer* | 1 | the king of France | inferred: he “has left behind only Gondi”, a French cardinal |
+| *ple* | 1 | we do not know | — |
+| *quan* | 1 | “cuán” (how), an ordinary word | inferred |
+
+![A line of cipher and, below it, what the key gives: is in bed with a continuous fever](docs/img/linea_v2.jpg)
+
+*Line 8 of f. 299r, with the letter of each sign below; in grey, the one we supply. Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, contrast-enhanced, with the reading added.*
 
 <!-- /clave -->
 
@@ -138,6 +154,33 @@ Both folios are counted. The signs are small and alike (the 5, the hooked s and 
 *Latest first. Earlier sections are kept below, as they were written.*
 
 ---
+
+### One text from the two copies: the second folio now reads as running prose · 29 December 2026
+
+![Two lines of signs from f. 299v with the letter of each below: only Gondi, who is so old that he cannot stir from a chair](docs/img/texto_unico.jpg)
+
+*Lines 4 and 5 of f. 299v: “[has left be]hind only Gondi, who is so old that he cannot stir from a chair, and those of Italy…”. Red, the letter the key gives; grey, the one we supply. Photo: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped, contrast-enhanced, with the letters added.*
+
+**In one sentence:** we made a single text by looking at the photo only where the two copies disagreed, and with it almost the whole letter reads, including the folio that gave only scattered phrases. The idea was Dan Bourdeau's (Cyphersolver).
+
+- **How.** Two readers (AI sessions) judged 161 clippings by shape alone (24 were controls, and they got them all right), without knowing what each copy said. They agreed on 152. The rules and predictions were saved before measuring ([`analisis/protocolo_texto_unico.md`](analisis/protocolo_texto_unico.md), in Spanish).
+- **What changes in the key.** The “hooked s” was not a separate sign: the **5 is “e” or “p”**, and the **4 is “e” or “h”**. The s with a double stroke (§) is “a”. A bar on top seems to double the letter. And ***aumenta* means “que”** (that, who).
+- **How much reads.** The key gives the letter the word needs in 96% of the signs of both folios. Whole words with nothing in brackets hold 79% of the letters of f. 299r and **81% of those of f. 299v**.
+- **What it says that is new.** The duke advises sending to Rome the cardinals who remain in Spain. He warns that few in Italy can be trusted. He wants the king to have so many cardinals of his own that they can exclude some and help others.
+- **It fits what is known from elsewhere.** According to [Pastor's history of the popes](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html), in the spring of 1605 Pietro Gondi was still in France (so was Charles of Lorraine, whom the letter does not name) and four other cardinals in Spain; Aldobrandini was proposing Ginnasi to the Spaniards, and Doria was on the Spanish side. That is what the letter says, and it supports the date of 1605 (inferred).
+
+| No. | Prediction, written before measuring | Result |
+|:---:|:---|:---|
+| 1 | The single text of f. 299v is more Spanish than either copy | **Holds.** Naturalness, −0.988 (the copies, −1.149 and −1.014); letters in known words, 46.9% (32.3 and 42.8%). On f. 299r the naturalness improves (−1.044) but not the words (39.9%; the first copy, 41.0%) |
+| 2 | The “hooked s” is not a separate sign | **Holds.** A reader who did not know which they were picked out 2 of 6 |
+| 3 | The 5 is also “p” | **Holds.** It is the best-fitting letter on f. 299v |
+| 4 | The § is “a” | **Holds.** It is the best fit in its 18 places |
+| 5 | The signs that the first copy read as “b” and are shaped like a v are “i” | **Holds** for the 10 places taken together |
+| 6 | The bar on top doubles the letter | **In part.** With the ♀ (ll), yes; with the Ω, “ss” comes second, behind “s” |
+| 7 | The sign that gains most if it is also “h” is the 4; with “j”, the Ω; with “p”, the 5 | **Two of three.** The “j” fails: the Ω comes fourth. That is why this letter is always in brackets |
+| 8 | *Aumenta* means “que” | **Holds.** “Que” is the first of 768 words in its six places |
+
+**What cannot be claimed.** This is an edition, not another test on text set aside: ideas 3 to 8 came from reading the letter, and what was measured is whether another letter or word would fit as well. Another reader, given only the letters of the key, reached a reading that differed in six places; we adopted three of theirs ([comparison](resultados/comparar_lecturas.txt), made afterwards). All the readers are Claude models and may share errors. An expert is still missing.
 
 ### A second copy, made blind, confirms the reading of the folio set aside · 28 December 2026
 
@@ -175,6 +218,7 @@ Biblioteca Nacional de España, Mss/1492, CC BY 4.0; cropped and contrast-enhanc
 | No. | Question | Result |
 |:---:|:---|:---|
 | 1 | Does the closed key read the folio set aside? | **Yes, but haltingly.** Without a value, 0 of 473 signs; naturalness, −1.15 (−1.35 was required; the best of 1,000 shuffled, −1.57; *Don Quixote*, −0.93 to −0.71); letters in known words, 32 % (30 % was required; the best shuffled, 17 %) |
+| 2 | What changes with a single text from the two copies? Eight predictions | **Almost the whole letter reads.** Six hold; 6 and 7 only in part. It is an edition, not text set aside ([details](#one-text-from-the-two-copies-the-second-folio-now-reads-as-running-prose--29-december-2026)) |
 
 Naturalness measures how much the letter sequences resemble those of the Spanish of *Don Quixote*: the closer to 0, the more Spanish. It cannot be compared with that of the other projects.
 
@@ -182,11 +226,12 @@ Naturalness measures how much the letter sequences resemble those of the Spanish
 
 1. Review of the reading by an expert in palaeography or in the period.
 2. Look for another copy of the letter, or the original, in the Archive of Simancas.
-3. Compare with the Savoy cipher of 1606 described by Satoshi Tomokiyo in *Cryptiana*. We have not looked at it yet, so as not to be led by it.
+3. Compare with the Savoy cipher of 1606 described by Satoshi Tomokiyo in *Cryptiana*. We have not compared them yet.
 
 ## Limits
 
-- Two independent transcriptions (they agree on 91% of the signs), both made by AI sessions: a human reader is still missing. The signs are small and alike.
+- Two independent transcriptions (they agree on 91% of the signs), both made by AI sessions: a human reader is still missing. The signs are small and alike. The single text and the reading are also the work of Claude models.
+- The 5 and the 4 stand for two letters each. That leaves room to choose: the word decides, not the sign.
 - The first check was not blind: whoever copied the folio set aside already knew the key. It was repeated with a copy made blind and comes out better (42.8% against 32.3%).
 - It is a chronicler's copy, not the original.
 - The prediction was saved in the history before the result, but that history was made on the author's computer.
@@ -198,11 +243,15 @@ Naturalness measures how much the letter sequences resemble those of the Spanish
 | [`lectura_carta_saboya_1607.en.md`](lectura_carta_saboya_1607.en.md) | **Reading** in English, with doubts and notes |
 | [`lectura_carta_saboya_1607.md`](lectura_carta_saboya_1607.md) | The same reading, in Spanish |
 | [`informe_carta_saboya_1607.md`](informe_carta_saboya_1607.md) | Work log: tests and decisions (in Spanish) |
-| [`resultados/edicion_v1.txt`](resultados/edicion_v1.txt) | What the key gives, line by line |
+| [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | The reading line by line, with corrected letters in brackets, and the counts |
+| [`resultados/edicion_v2_correcciones.tsv`](resultados/edicion_v2_correcciones.tsv) | Every correction: sign, value and what we read |
+| [`resultados/transcripcion_v3_unica.txt`](resultados/transcripcion_v3_unica.txt) | The single text of both folios, sign by sign |
+| [`analisis/tabla_1607_v2.py`](analisis/tabla_1607_v2.py) | The corrected key, with the reason for each change |
+| [`resultados/edicion_v1.txt`](resultados/edicion_v1.txt) | What the first key gave, line by line |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | The signs of folio 299r |
 | [`resultados/transcripcion_v1_reserva.txt`](resultados/transcripcion_v1_reserva.txt) | The signs of folio 299v |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | What was expected of test 1, written beforehand |
-| [`analisis/tabla_1607.py`](analisis/tabla_1607.py) | The closed key |
+| [`analisis/tabla_1607.py`](analisis/tabla_1607.py) | The first key, sealed (not to be changed) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |
 
 ## How to reproduce it
@@ -214,16 +263,20 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/tabla_1607.py resultados/transcripcion_v1_trabajo.txt
 python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/edicion_v2.py .
+python3 -I analisis/medir_texto_unico.py . despues
+python3 -I analisis/medir_letras_que_faltan.py .
+python3 -I analisis/medir_aumenta.py .
 python3 -I analisis/comparar_copias_v1.py .
 python3 -I analisis/prueba_reserva_ciega.py .
 ```
 
-The first command compares hashes; the second reads the working folio; the third repeats test 1 (it needs *Don Quixote*); the fourth checks the reading against the key. The last two compare the blind copy with the first and repeat test 1 with it. The transcription was made by a model looking at the images, so no script can repeat it.
+The first command compares hashes; the second reads the working folio; the third repeats test 1 (it needs *Don Quixote*); the fourth checks the reading against the key and writes these pages. The next four make the edition and the measurements of the single text (they need *Don Quixote*). The last two compare the blind copy with the first and repeat test 1 with it. The transcription was made by a model looking at the images, so no script can repeat it.
 
 ## Credits
 
 - Photographs: Biblioteca Nacional de España, Mss/1492, images 302 and 303 ([record](https://bnedigital.bne.es/bd/es/card?id=f2a609a2-4b06-4c18-8437-000108900d64)), CC BY 4.0.
-- The lead that the letter was undeciphered comes from Cyphersolver ([entry 11984](https://cyphersolver.com/solve/11984.html)).
+- The lead that the letter was undeciphered comes from Cyphersolver ([entry 11984](https://cyphersolver.com/solve/11984.html)). The idea of making a single text is Dan Bourdeau's ([issue 4274](https://github.com/dbourdeau/cyphersolver/issues/4274)).
 - Comparison text for test 1: Cervantes, *Don Quixote*, [Project Gutenberg](https://www.gutenberg.org/ebooks/2000).
 
 The analyses were written and run with the help of Claude (Anthropic) as a programming assistant.
