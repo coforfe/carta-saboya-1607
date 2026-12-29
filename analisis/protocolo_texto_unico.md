@@ -82,3 +82,11 @@ Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 2
 - **Predicción 7.** Se deja que un signo, uno cada vez, valga además «h», «j» o «p». De todos los signos, el que más mejora el texto es el **4 para la h**, la **Ω para la j** y el **5 para la p**.
   La refuta que ese signo no quede entre los tres primeros. El modelo de lengua es el del *Quijote* con h y j (x cuenta como j).
 - **Aviso.** Las tres ideas salen de leer el texto. Lo que se mide es si algún otro signo lo haría igual de bien.
+
+## Quinto añadido: la palabra «aumenta» (escrito antes de medir)
+
+- Vista en contexto, «aumenta» parece valer siempre **«que»**: «los cardenales que quedan en España ⟨que⟩ son de mucha cabeza», «ay poco ⟨que⟩ fiar», «querría yo ⟨que⟩ fuessen tantos».
+- **Predicción 8.** En los seis huecos de «aumenta» (v01, v03, v07, v08, v09, v11) se prueban todas las palabras corrientes del *Quijote* (50 usos o más) según la palabra de antes y la de después.
+  La refuta que «que» no sea la primera. En r22 («acuenta», escrita distinta) se mide aparte y no cuenta.
+- **Controles.** Positivo: seis huecos al azar del *Quijote* donde sí había «que». Negativo: seis huecos donde había otra palabra; se cuenta cuántas veces sale «que» por error.
+- **Aviso.** La idea es anterior a la medida; las palabras vecinas salen de nuestra lectura.
