@@ -1,0 +1,33 @@
+{
+ "copias": [
+  {
+   "copia": "A",
+   "folio": "299r",
+   "signos": 888,
+   "naturalidad": -1.078,
+   "letras_en_palabras": 0.41
+  },
+  {
+   "copia": "A",
+   "folio": "299v",
+   "signos": 473,
+   "naturalidad": -1.149,
+   "letras_en_palabras": 0.323
+  },
+  {
+   "copia": "B",
+   "folio": "299r",
+   "signos": 888,
+   "naturalidad": -1.156,
+   "letras_en_palabras": 0.357
+  },
+  {
+   "copia": "B",
+   "folio": "299v",
+   "signos": 472,
+   "naturalidad": -1.014,
+   "letras_en_palabras": 0.428
+  }
+ ],
+ "segundo_valor_del_5": {}
+}

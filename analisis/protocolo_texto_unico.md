@@ -1,0 +1,41 @@
+# Un solo texto a partir de las dos copias (Saboya, ff. 299r-299v): reglas y predicción · 2026-12-29
+
+Escrito y guardado (commit local) antes de juzgar ninguna diferencia. Lo pidió Daniel Bourdeau en Cyphersolver (aviso 4274, 29-XII-2026): mirar la foto
+solo donde las dos copias difieren y hacer un texto único.
+
+## Qué se compara
+
+- Copia A: `transcripcion_v1_trabajo.txt` y `transcripcion_v1_reserva.txt`. Copia B, a ciegas: `transcripcion_v2_ciega.txt`. Ninguna se corrige.
+- B dio otros nombres a formas que A junta (S y $ = 5, T = +, 9 = q, ( = n, = = +). Se traducen, como en `comparar_copias_v1.py`.
+- Las dos se alinean signo a signo (`analisis/juicio_texto_unico.py`). Cada sitio en que difieren es una pregunta.
+
+- **Repaso.** La confusión más frecuente entre las copias es rombo/♀ (A/L en la clave). Por eso se preguntan también todos los rombos en que A y B
+  coinciden (rombo o ♀). El criterio es de forma y vale para todos, no solo para los que leen mal.
+- El «9» de la copia B («círculo con rabo, sin cruz») no se traduce: se pregunta si es rombo o ♀.
+
+## Cómo se decide
+
+- Lectores nuevos (sesiones de IA) ven, para cada pregunta, el trozo de la foto y las dos opciones **dibujadas con muestras de la misma mano**, sacadas de
+  sitios en que A y B coinciden. No ven nombres de signos, la clave, las lecturas, ni cuál de las copias da cada opción (orden sorteado, semilla 20360010).
+- Van mezclados 24 controles: sitios en que A y B coinciden, con una opción falsa tomada de las confusiones habituales. Si un lector falla más de 4, su juicio no vale.
+- Contestan dos lectores que no se ven, con distinto sorteo. Donde no coincidan contesta un tercero y vale la mayoría.
+- El texto único toma lo que coincide y, donde no, lo que digan los lectores. Sin mayoría queda la copia B, hecha a ciegas, marcada como dudosa.
+  **No se decide por el sentido.** Lo que luego pida el sentido va en la lectura, entre corchetes, no en el texto único.
+
+## Predicciones
+
+La clave (`tabla_1607.py`) no se toca. Medidas, las de la prueba 1, en el f. 299v: naturalidad y letras dentro de palabras del *Quijote*.
+Antes: copia A, −1,149 y 32,3 %; copia B, −1,014 y 42,8 %.
+
+1. **Texto único en el f. 299v:** naturalidad ≥ −1,014 y letras en palabras ≥ 42,8 %, es decir, no peor que la mejor copia.
+   La refuta quedar en alguna de las dos por debajo de la copia A. Entre medias, dudosa.
+2. **La «s con gancho» (S = p).** La copia A la distinguió del 5 en seis sitios; la copia B, no. Se piden a ciegas, mezclados con 30 cincos, y el lector separa
+   los que tienen un gancho por debajo. Se predice que **no** se sostiene: el lector no señala al menos 5 de los 6 con menos del 15 % de los cincos.
+3. **El 5 vale «e» o «p».** Si la copia confunde los dos signos, al dejar que cada 5 valga «e» u otra letra, la que más debe mejorar el f. 299v es la «p».
+   Se prueba con todas las letras. Se predice que la «p» queda la primera. La refuta quedar fuera de las tres primeras.
+   **Aviso:** esta idea salió de mirar la salida del f. 299v («no se euede», «eienso que ay eoco»). El cálculo no se ha hecho todavía, pero no es una
+   predicción a ciegas.
+
+## Límites conocidos
+
+Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 25 píxeles por signo. Es la copia de un cronista, no el original.

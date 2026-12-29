@@ -1,0 +1,56 @@
+"""Medidas del texto único (protocolo_texto_unico.md), con la clave de 1607 sin tocar.
+Uso: python3 -I analisis/medir_texto_unico.py . antes|despues
+1) naturalidad y letras en palabras del Quijote, como en prueba_reserva.py, en cada folio y copia;
+3) segundo valor del 5: para cada letra X, naturalidad si cada 5 puede valer «e» o X (la mejor elección, buscada con un haz)."""
+import json, math, re, sys, unicodedata
+from collections import Counter
+from pathlib import Path
+R = Path(sys.argv[1]); FASE = sys.argv[2]; sys.path.insert(0, str(R / "analisis")); import tabla_1607 as T
+def lim(s): return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if c.isalpha()).replace('v', 'u').replace('j', 'i').replace('y', 'i').replace('z', 'c').replace('h', '')
+Q = (R / 'datos/referencia/pg2000_es_quijote.txt').read_text(encoding='utf8'); W = Counter(lim(w) for w in re.findall(r'\w+', Q)); W.pop('', None)
+q = lim(Q); G = Counter(q[i:i+4] for i in range(len(q) - 3)); G3 = Counter(q[i:i+3] for i in range(len(q) - 2))
+lp = lambda a, c: math.log10((G[a + c] + .1) / (G3[a] + 3))
+def nat(s): return sum(lp(s[i:i+3], s[i+3]) for i in range(len(s) - 3)) / max(1, len(s) - 3)
+def parte(s, m=12):
+    b = [0] * (len(s) + 1)
+    for i in range(1, len(s) + 1): b[i] = max([b[i-1]] + [b[j] + i - j for j in range(max(0, i - m), i - 3) if W[s[j:i]] >= 3])
+    return b[-1] / len(s)
+N = {'S': '5', '$': '5', 'T': '+', '9': 'q', '(': 'n', '=': '+', '^': ''}
+def carga(fs, folio, nombres=False):
+    J = ''
+    for f in fs:
+        for l in open(R / 'resultados' / f, encoding='utf8'):
+            if l.startswith('#') or not l.strip(): continue
+            k, _, t = l.rstrip('\n').partition(' '); k = 'v' if k[0] == 'v' else 'r'
+            if k == folio: J += re.sub(r'\[[^\]]*\]|\{[^}]*\}|[?\s]', '', t)
+    return ''.join(N.get(c, c) for c in J) if nombres else J
+def haz(J, X, ancho=400):
+    H = {'': (0.0, '')}
+    for c in J:
+        v = lim(T.VALOR.get(c, '')); op = [v] if c != '5' else sorted({'e', X}); M = {}
+        for a, (p, s) in H.items():
+            for o in op:
+                if not o: M[a] = max(M.get(a, (-1e9, '')), (p, s)); continue
+                p2 = p + (lp(a, o) if len(a) == 3 else 0); b = (a + o)[-3:]
+                if b not in M or M[b][0] < p2: M[b] = (p2, s + o)
+        H = dict(sorted(M.items(), key=lambda t: -t[1][0])[:ancho])
+    p, s = max(H.values()); return p / max(1, len(s) - 3), s
+
+
+def main():
+    CO = {"A": (["transcripcion_v1_trabajo.txt", "transcripcion_v1_reserva.txt"], False), "B": (["transcripcion_v2_ciega.txt"], True)}
+    if FASE == "despues": CO["texto único"] = (["transcripcion_v3_unica.txt"], False)
+    res = {"copias": [], "segundo_valor_del_5": {}}
+    for n, (fs, no) in CO.items():
+        for folio in "rv":
+            J = carga(fs, folio, no); s = lim(''.join(T.VALOR.get(c, '') for c in J))
+            res["copias"].append(dict(copia=n, folio="299" + folio, signos=len(J), naturalidad=round(nat(s), 3), letras_en_palabras=round(parte(s), 3))); print(res["copias"][-1])
+    if FASE == "despues":
+        for folio in "vr":
+            J = carga(["transcripcion_v3_unica.txt"], folio); L = sorted((round(haz(J, X)[0], 4), X) for X in "abcdefgilmnopqrstu")[::-1]
+            res["segundo_valor_del_5"]["299" + folio] = [[x, n] for n, x in L]; print("299" + folio, L[:6], "…", L[-1])
+            s = haz(J, "p")[1]; res["segundo_valor_del_5"]["299" + folio + " con p"] = dict(letras_en_palabras=round(parte(s), 3), texto=s)
+    (R / f"resultados/medida_texto_unico_{FASE}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__": main()
