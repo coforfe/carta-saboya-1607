@@ -75,3 +75,10 @@ Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 2
 - **Círculo abierto con raya larga (0):** dos sitios, r22 y v05. Los dos lectores dicen que es el mismo signo y que no está en la cartilla.
 - Con tres y dos usos no hay prueba posible para Z ni para 0: si se les da valor, será **inferido**.
 - El texto único queda cerrado en el commit que lleva este añadido. Después se mide.
+
+## Cuarto añadido: dos letras que faltaban (escrito tras las medidas 1-6 y antes de esta)
+
+- En la tabla sellada no hay h ni j. Al leer el texto único, el 4 parece valer también «h» (a·4·acer, muc·4·a, dic·4·o, 4·acienda) y la Ω también «j/x» (uie·Ω·o, me·Ω·or, de·Ω·ado).
+- **Predicción 7.** Se deja que un signo, uno cada vez, valga además «h», «j» o «p». De todos los signos, el que más mejora el texto es el **4 para la h**, la **Ω para la j** y el **5 para la p**.
+  La refuta que ese signo no quede entre los tres primeros. El modelo de lengua es el del *Quijote* con h y j (x cuenta como j).
+- **Aviso.** Las tres ideas salen de leer el texto. Lo que se mide es si algún otro signo lo haría igual de bien.
