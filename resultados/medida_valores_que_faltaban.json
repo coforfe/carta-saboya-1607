@@ -1,0 +1,29 @@
+{
+ "x/j": {
+  "palabras": {
+   "dexo": "w",
+   "dexado": "w",
+   "viejo": "w",
+   "mejor": "w",
+   "congoxa": "8"
+  },
+  "signo": "w",
+  "frecuencia_del_signo": 0.088,
+  "coinciden": "4 de 5",
+  "probabilidad_por_azar": 0.0018,
+  "se_admite": true
+ },
+ "g": {
+  "palabras": {
+   "gallarda": "+",
+   "obligacion": "+",
+   "gusto": "+"
+  },
+  "signo": "+",
+  "frecuencia_del_signo": 0.0645,
+  "coinciden": "3 de 3",
+  "probabilidad_por_azar": 0.0045,
+  "se_admite": true,
+  "el_3_sale_despues_del_v10": 0
+ }
+}

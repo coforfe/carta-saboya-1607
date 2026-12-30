@@ -40,8 +40,10 @@ def ventanas(lec):
         for t in re.sub(r"\[[^\]]*\]", " @ ", r[v["n"]]).split():
             t = t.lstrip("~"); y = t.endswith("^"); t = t.rstrip("^"); g = "[" if t == "@" else c["signos"].get(t, t if t in "?*" else "?"); s.append(RAYA.get(g, g) if y else g)
         base = ["[" if len(g) > 1 else g for g in V[k][a:b + 1]]
-        for i, g in alinea(base, s):
+        al = alinea(base, s)
+        for i, g in al:
             if i % 1 and (i < 0 or i > b - a): continue          # en los extremos no se añade nada
+            if not g and not (any(x for j, x in al if j < i) and any(x for j, x in al if j > i)): continue    # ni se quita: si falta el primero o el último, es que el recorte no lo cogió (corregido tras abrir las respuestas: v04)
             o.setdefault((k, a + i), set()).add(g)
     return o, {(v["renglon"], i): v["tipo"] for v in c["ventanas"] for i in range(v["a"], v["b"] + 1)}
 

@@ -1,0 +1,46 @@
+# Tercera edición, cotejada signo a signo (analisis/edicion_v3.py): texto único v4 y clave v3.
+# Letra limpia: la da la clave en ese sitio. [ ]: la ponemos nosotros (el signo dice otra cosa o falta). ⟨ ⟩: borrón que la admite. < >: signo de sobra. ( ): letras de una abreviatura.
+# { }: palabra en claro entre los signos. ·: signo que no entendemos. _: la palabra sigue en el renglón siguiente. Se conserva la grafía; u/v, i/y, ñ y ç son nuestras.
+r01  no se traten l_
+r02  os negocios como se ha hech_
+r03  [o] ·· [h]as[t]a [a]gora pues si este papa falta no s[e] mira
+r04  sino a hacer uno de los tres que son Serafino Ver_
+r05  ona y Baronyo que son los mas confidentes de l[a] pa_
+r06  rte contraria de la de {Jusepe} como <s> di seguro dal d(i)cho
+r07  marques entendera el cardena[l] Aldobrandin
+r08  esta en la cama con callentura continua y muy pe[l]_
+r09  ig[r]oso creo yo de pena y de congo[x]a de las cosas pa_
+r10  sa[d]as el suplica a {Jusepe} de perdonarle si no le a pod_
+r11  i[do] dar entera y particular cuenta de todo lo s[u]_
+r12  cedid[o] pues su grave enfermedad lo a estorbad[o] y que n_
+r13  o dexo siempre de asegur[a]r {Jusepe} {quan} deseos[o] es de
+r14  ser[v]irle como no sea estorbado ni engañado
+r15  como el presupone de sus min[i]stros la [p]ruden_
+r16  cia de VM es tal que mira⟨r⟩a por el bien general de la
+r17  cristiandad y particular de su servicio y reyn_
+r18  os y de todos sus criados <·> {no queriendo detener más este correo}
+r19  {solo diré que} en los ya propuestos a {Jusepe} creaturas de A_
+r20  ldobrandino abra facili⟨d⟩ad en hacer uno dellos si l_
+r21  os cardenales sus vasallos y afecionados l[e] ayuda_
+r22  ran en ello si el c[a]rdenal Gimnasio {a cuenta} a pasad_
+r23  o por aqui y fue nuncio<n> fuese confidente q(ue) creo q_
+r24  ue a Aldobran<·>dino vendra mas en el que en ninguno y si
+r25  {Jusepe} sera servido embiar aun los cardenales que qued_
+v01  an en España {aumenta} son d[e] mucha ca⟨b⟩eça prudencia y t_
+v02  ienen hacienda que gastar no seria que de grandissi_
+v03  mo servicio a {Jusepe} pues vemos {aumenta} {azer} no a dex_
+v04  ado solo que Gondi que es tan viejo que
+v05  no se puede menear de una silla y los de Ytalia
+v06  tienen entre ellos tantos inter[e]ses y facion_
+v07  es {aumenta} si no son de los Alemanes y Oria
+v08  {ple} pienso que ay poco {aumenta} fiar y por eso que_
+v09  [r]ia yo {aumenta} fuessen tantos los criado[s] de {Jusepe}
+v10  que de si solos hiciesen una pa[r]te tan gall⟨a⟩rda
+v11  {aumenta} añadiendose a ellos los que tien[e]n obl_
+v12  [i]gacion di eser parciales suyos o los <a> mal conten_
+v13  tos de otras faciones pudiesen escluir y ayudar
+v14  a los que pareciese mejor y fuese de gusto de {Jusepe}
+
+# Palabras que no salen limpias
+# 299r: hech[o], ··, [h]as[t]a, [a]gora, s[e], l[a], cardena[l], pe[l]ig[r]oso, congo[x]a, pasa[d]as, podi[do], s[u]cedid[o], estorbad[o], asegur[a]r, deseos[o], ser[v]irle, min[i]stros, [p]rudencia, mira⟨r⟩a, facili⟨d⟩ad, l[e], c[a]rdenal, nuncio<n>, Aldobran<·>dino
+# 299v: d[e], ca⟨b⟩eça, inter[e]ses, que[r]ia, criado[s], pa[r]te, gall⟨a⟩rda, tien[e]n, obl[i]gacion

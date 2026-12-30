@@ -120,3 +120,9 @@ Es una decisión de edición (inferido), y se cuenta aparte cuántas letras gana
 **Precisiones, antes de abrir las respuestas.** (a) Si la pareja de las formas pide un cambio y los dos lectores de las ventanas ven el signo que ya había (o al revés), no se cambia. (b) En los extremos de una ventana no se admiten signos añadidos.
 (c) «?» y «*» no deciden nada: si los dos lectores ponen «*» en el mismo sitio, el signo pasa a «?». (d) La raya encima (`^`) convierte Ω, ♀ y el círculo en sus dobles. (e) Naturalidad de la previsión 12: con la clave v2, eligiendo en cada signo de dos valores
 la letra que mejor queda, igual antes y después (`analisis/texto_unico_v4.py`).
+
+**Tras abrir las respuestas (2026-12-30).** Las cuatro previsiones se cumplen: en las ventanas al azar cambia 1 signo de 192; la Ω de r12 lleva raya y ninguna otra más; tres de las cuatro `#` son `t` y ninguna de las otras 60; la naturalidad sube de -0,938 a -0,929.
+Los dos lectores de formas coinciden en 438 de 443 signos. Dos cosas se añadieron **después** de ver las respuestas, y se dicen como tales:
+- **Los bordes de las ventanas.** El programa quitaba dos signos de v04 porque el recorte no los había cogido. Ahora tampoco se quita nada en los extremos. Solo cambiaba ese sitio.
+- **Borrones.** Cuando los dos lectores ponen `?` y nombran el mismo signo entre los dos que ven posibles, y ese signo da la letra que pide la palabra, la letra va entre ⟨ ⟩. Son cuatro: r16 (*mirara*), r20 (*facilidad*), v01 (*cabeça*) y v10 (*gallarda*).
+  No se cuentan como leídas en la cuenta estricta; se da al lado la cuenta con ellas.

@@ -1,0 +1,79 @@
+{
+ "con_la_clave_v3": {
+  "299r": {
+   "signos": 891,
+   "palabras": 212,
+   "limpias": 188,
+   "con_borron": 2,
+   "letras": 904,
+   "letras_limpias": 745,
+   "letras_con_borron": 15,
+   "por_ciento": 82.4,
+   "por_ciento_con_borrones": 84.1,
+   "por_ciento_palabras": 88.7
+  },
+  "299v": {
+   "signos": 475,
+   "palabras": 115,
+   "limpias": 106,
+   "con_borron": 2,
+   "letras": 485,
+   "letras_limpias": 426,
+   "letras_con_borron": 14,
+   "por_ciento": 87.8,
+   "por_ciento_con_borrones": 90.7,
+   "por_ciento_palabras": 92.2
+  },
+  "los_dos": {
+   "signos": 1366,
+   "palabras": 327,
+   "limpias": 294,
+   "con_borron": 4,
+   "letras": 1389,
+   "letras_limpias": 1171,
+   "letras_con_borron": 29,
+   "por_ciento": 84.3,
+   "por_ciento_con_borrones": 86.4,
+   "por_ciento_palabras": 89.9
+  }
+ },
+ "con_la_clave_v2": {
+  "299r": {
+   "signos": 891,
+   "palabras": 212,
+   "limpias": 187,
+   "con_borron": 2,
+   "letras": 904,
+   "letras_limpias": 741,
+   "letras_con_borron": 15,
+   "por_ciento": 82.0,
+   "por_ciento_con_borrones": 83.6,
+   "por_ciento_palabras": 88.2
+  },
+  "299v": {
+   "signos": 475,
+   "palabras": 115,
+   "limpias": 102,
+   "con_borron": 1,
+   "letras": 485,
+   "letras_limpias": 405,
+   "letras_con_borron": 6,
+   "por_ciento": 83.5,
+   "por_ciento_con_borrones": 84.7,
+   "por_ciento_palabras": 88.7
+  },
+  "los_dos": {
+   "signos": 1366,
+   "palabras": 327,
+   "limpias": 289,
+   "con_borron": 3,
+   "letras": 1389,
+   "letras_limpias": 1146,
+   "letras_con_borron": 21,
+   "por_ciento": 82.5,
+   "por_ciento_con_borrones": 84.0,
+   "por_ciento_palabras": 88.4
+  }
+ },
+ "letras_en_formas_italianas": 11
+}

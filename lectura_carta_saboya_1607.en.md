@@ -1,6 +1,6 @@
 # The Duke of Savoy's cipher letter, 1607: reading
 
-Biblioteca Nacional de España, Mss/1492, ff. 299r-299v: copy of the letter written “at Ribol” (Rivoli) on 28 April 1607. Reading of 29 December 2026 (the first is of the 26th), with a key drawn from the text itself. It still needs review by an expert. [En español](lectura_carta_saboya_1607.md).
+Biblioteca Nacional de España, Mss/1492, ff. 299r-299v: copy of the letter written “at Ribol” (Rivoli) on 28 April 1607. Reading of 30 December 2026 (the first is of the 26th), with a key drawn from the text itself. It still needs review by an expert. [En español](lectura_carta_saboya_1607.md).
 
 ## In a few words
 
@@ -13,9 +13,9 @@ He also gives a piece of advice: send to Rome the cardinals who remain in Spain.
 Our translation, made from the [Spanish reading](lectura_carta_saboya_1607.md), which marks the copyist's slips and what we have supplied. […] = a passage that makes no sense; (?) = doubtful; ‖ = change of folio. In italics, the words that the copy gives in clear among the cipher, translated where we think we know what they mean.
 
 <!-- texto -->
-Let business not be handled as it has been […] until now, for if this pope is lost, all eyes are on making one of the three pope: Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as is certain.
+Let business not be handled as it has been […] until now, for if this pope is lost, all eyes are on making one of the three pope: Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as you will surely learn from the said marquis.
 
-From the said marquis you will learn [that] Cardinal Aldobrandino is in bed with a continuous fever and in great danger, I believe from grief and distress over what has happened. He begs *Jusepe* to forgive him if he has not been able to give a full and detailed account of all that took place, since his grave illness prevented it, and [says] that he never ceased to assure *Jusepe* *how* eager he is to serve him, provided he is not hindered or deceived, as he supposes of his ministers. Your Majesty's prudence is such that it will look to the general good of Christendom and to the particular good of your service and kingdoms and of all your servants.
+Cardinal Aldobrandino is in bed with a continuous fever and in great danger, I believe from grief and distress over what has happened. He begs *Jusepe* to forgive him if he has not been able to give a full and detailed account of all that took place, since his grave illness prevented it, and [says] that he never ceased to assure *Jusepe* *how* eager he is to serve him, provided he is not hindered or deceived, as he supposes of his ministers. Your Majesty's prudence is such that it will look to the general good of Christendom and to the particular good of your service and kingdoms and of all your servants.
 
 *[In clear: Not wishing to hold this courier any longer, I shall only say that]* among those already put forward to *Jusepe*, creatures of Aldobrandino, it will be easy to make one of them pope, if the cardinals who are his vassals and supporters helped him in it, and if Cardinal Ginnasi, *who* (?) has passed through here and was nuncio, were trusted; for I believe Aldobrandino will agree to him sooner than to anyone.
 
@@ -48,11 +48,11 @@ And those of Italy have so many interests and factions among them *that*, unless
 ## Doubts
 
 - **“[…]”, lines 2 and 3 of f. 299r:** there is a passage struck out and a corrected sign. It makes no sense to us.
-- **“as is certain”:** the Spanish could also be “as you will learn more surely from the said marquis”.
+- **“as you will surely learn from the said marquis”:** the cipher has “di” and “dal”, which are Italian (“of”, “from the”); we leave them. There is an extra sign before “di”. Until the 29th we read “as is certain”.
 - **“he never ceased to assure”:** this seems to be the sense, but it is not clear who is speaking.
-- **“so old”:** the other reader proposes a slightly different wording, with the same meaning.
+- **“bound to be his partisans”:** another Italian form, “di eser”. **“Aldobrandino will agree to him sooner”:** the Spanish says “a Aldobrandino vendrá más en él”; the sense is inferred.
 - **Turns of phrase** such as “no sería que de” and “solo que Gondi” are written like that. They look like French or Italian constructions (inferred).
 - **The agreed words.** *Aumenta* means “que” (measured). *A cuenta* may be the same word miscopied: in the photo it reads differently. *Azer* and *Jusepe* are inferred. We do not understand *ple*; the first copy read “ples”.
-- **Copying slips that recur:** “s” for j or x (de[x]ado, vie[j]o, me[j]or), “d” for g ([g]usto, [g]allarda), “r” for u or v ([v]emos, m[u]cha). The first may not be a slip but the way those letters were written; the measurement does not confirm it.
+- **The Ω for x or j, and the cross for g.** They appear in four words of five and in three of three, so we take them as values of the key. It could also be a slip the chronicler repeated: so few words cannot tell the two apart.
 - **The date.** The copy seems to say 1607. Gondi still in France, cardinals yet to leave Spain and Ginnasi just passed through Savoy all fit the spring of 1605, according to [Pastor's history](https://www.cristoraul.org/ENGLISH/readinghall/THIRDMILLENNIUMLIBRARY/LUDWIG-VON-PASTOR/1-PAUL-V_The-Conclaves-in-the-Spring-of-1605-Leo-XI-and-Paul-V.html) (inferred).
 - **The signature** of the copy has not been read with certainty.

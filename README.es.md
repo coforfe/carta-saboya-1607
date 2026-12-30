@@ -10,7 +10,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 29 de diciembre de 2026.*
+*Última actualización: 30 de diciembre de 2026.*
 
 En abril de 1607 el duque Carlos Manuel de Saboya escribió desde Rívoli a su cuñado Felipe III. La parte delicada va en cifra. La conocemos por la copia de un cronista que se conserva en la Biblioteca Nacional de España (Mss/1492, f. 299). Hemos buscado lecturas anteriores y no hemos encontrado ninguna, sin agotar la búsqueda; no se han mirado archivos ni ediciones impresas.
 
@@ -23,9 +23,9 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 ### Lo que sabemos
 
 - **De qué trata.** Del próximo cónclave. El papa ha estado muy enfermo. El duque avisa de que Serafino, Verona y Baronio son de confianza del partido contrario al rey, cuenta que Aldobrandino está en cama con fiebre y propone al cardenal Gimnasio, que fue nuncio en España. Pide que el rey mande a Roma a los cardenales que quedan en España, para poder excluir a unos y ayudar a otros.
-- **El sistema:** una letra por signo, con dos o tres signos para las letras más frecuentes, dos signos que valen dos letras y palabras convenidas escritas en claro. Una de ellas, *aumenta*, quiere decir «que».
+- **El sistema:** una letra por signo, con dos o tres signos para las letras más frecuentes, cuatro signos que valen más de una letra y palabras convenidas escritas en claro. Una de ellas, *aumenta*, quiere decir «que».
 - **La clave funciona en texto que no se usó para hacerla** (prueba 1): en el segundo folio todos los signos tienen valor y el castellano es mucho mejor que con 1.000 claves barajadas.
-- **La carta se lee casi entera:** en palabras sin nada corregido están el 79 % de las letras del primer folio y el 81 % de las del segundo.
+- **La carta se lee casi entera:** en palabras sin nada corregido están el 82 % de las letras del primer folio y el 88 % de las del segundo (el 84 % de toda la cifra).
 
 ### Lo que no sabemos
 
@@ -82,55 +82,57 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 
 ## Qué dice la carta, en español y en inglés
 
-Se conserva la ortografía de la copia; la puntuación, las mayúsculas y los acentos son nuestros. Entre «[ ]», las letras que ponemos nosotros porque el signo falta o dice otra cosa; «[…]» es lo que no se entiende; «‖», el cambio de folio. En cursiva, las palabras que vienen en claro; entre paréntesis, lo que creemos que valen. Lectura de un modelo de Claude, sin revisión experta.
+Se conserva la ortografía de la copia; la puntuación, las mayúsculas y los acentos son nuestros. Entre «[ ]», las letras que ponemos nosotros porque el signo falta, está borroso o dice otra cosa; entre paréntesis dentro de una palabra, las que faltan en una abreviatura; «[…]» es lo que no se entiende; «‖», el cambio de folio. En cursiva, las palabras que vienen en claro; entre paréntesis, lo que creemos que valen. Lectura de un modelo de Claude, sin revisión experta.
 
 <!-- texto -->
 | Español | Inglés |
 |:---|:---|
-| No se traten los negocios como se ha hech[o] […] has[t]a [a]gora, pues, si este papa falta, no s[e] mira sino a hacer uno de los tres, que son Serafino, Verona y Baronyo, q[u]e son los más confidentes de l[a] parte contraria de la de *Jusepe*, como [e]s d[e] seguro. | Let business not be handled as it has been […] until now, for if this pope is lost, all eyes are on making one of the three pope: Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as is certain. |
-| D[e]l d[i]cho marqués entenderá [que] el cardena[l] Aldob[r]andin[o] está en la cama con calentura continua y muy pe[l]ig[r]oso, creo yo de pena y de congo[x]a de las cosas pasa[d]as. Él suplica a *Jusepe* de perdona[r]le si no le a podi[do] dar entera y particular cuenta de todo lo s[u]cedid[o], pue[s] su grave enfermedad lo a estorbad[o], y que no de[x]ó siempre de asegur[ar] [a] *Jusepe* *quan* deseos[o] es de ser[v]irle, como no sea estorbado ni engañado, como él presupone de sus min[i]stros. La [p]rudencia de V. M. es tal que mira[r]á por el bien general de la cristiandad y particular de su servicio y reyn[o]s y de todos sus criados. | From the said marquis you will learn [that] Cardinal Aldobrandino is in bed with a continuous fever and in great danger, I believe from grief and distress over what has happened. He begs *Jusepe* to forgive him if he has not been able to give a full and detailed account of all that took place, since his grave illness prevented it, and [says] that he never ceased to assure *Jusepe* *how* eager he is to serve him, provided he is not hindered or deceived, as he supposes of his ministers. Your Majesty's prudence is such that it will look to the general good of Christendom and to the particular good of your service and kingdoms and of all your servants. |
-| *[En claro: no queriendo detener más este correo, solo diré que]* en los ya propuestos a *Jusepe*, creaturas de Aldobrandino, abrá facili[d]ad en hacer uno dellos, si los cardenales sus vasallos y afecionados l[e] ayudaran en ello; si el c[a]rdenal Gimnasio, *a cuenta* (¿que?) a pasado por aquí y fue nuncio, fuese confidente, q[ue] creo que Aldobrandino vendrá más en él que en ninguno. | *[In clear: Not wishing to hold this courier any longer, I shall only say that]* among those already put forward to *Jusepe*, creatures of Aldobrandino, it will be easy to make one of them pope, if the cardinals who are his vassals and supporters helped him in it, and if Cardinal Ginnasi, *who* (?) has passed through here and was nuncio, were trusted; for I believe Aldobrandino will agree to him sooner than to anyone. |
-| Y si *Jusepe* será servido embiar aun los cardenales que qued‖an en España, *aumenta* (que) son d[e] m[u]cha ca[b]eça, prudencia, y tienen hacienda que gastar, no sería que de grandíssimo servicio a *Jusepe*; pues [v]emos *aumenta* (que) *azer* (¿el rey de Francia?) no a de[x]ado solo que Gondi, que es tan vie[j]o que no se puede menear de una silla. | And if *Jusepe* is pleased to send also the cardinals who remain ‖ in Spain, *who* are men of great judgement and prudence and have wealth to spend, it could only be of the greatest service to *Jusepe*; for we see *that* *azer* (the king of France?) has left behind only Gondi, who is so old that he cannot stir from a chair. |
-| Y los de Ytalia tienen entre ellos tantos inter[e]ses y faciones, *aumenta* (que), si no son de los Alemanes y Oria, *ple* (?), pienso que ay poco *aumenta* (que) fiar. Y por eso que[rr]ía yo *aumenta* (que) fuessen tantos los criado[s] de *Jusepe*, que de sí solos hiciesen una pa[r]te tan [g]a[l]l[a]rda, *aumenta* (que), añadiéndose a ellos los que tien[e]n obl[ig]ación de ser parciales suyos, o los mal contentos de otras faciones, pudiesen escluir, y ayudar a los que pareciese me[j]or y fuese de [g]usto de *Jusepe*. | And those of Italy have so many interests and factions among them *that*, unless they belong to the Germans and Oria, *ple* (?), I think there is little *that* one can trust. And so I would wish *that* the servants of *Jusepe* were so many that by themselves they made up a party so gallant *that*, joined by those who are bound to be his partisans, or by the malcontents of other factions, they could exclude, and could help those who seemed best and were to *Jusepe*'s liking. |
+| No se traten los negocios como se ha hech[o] […] [h]as[t]a [a]gora, pues, si este papa falta, no s[e] mira sino a hacer uno de los tres, que son Serafino, Verona y Baronyo, que son los más confidentes de l[a] parte contraria de la de *Jusepe*, como di seguro dal d(i)cho marqués entenderá. | Let business not be handled as it has been […] until now, for if this pope is lost, all eyes are on making one of the three pope: Serafino, Verona and Baronio, who are the most trusted men of the party opposed to that of *Jusepe*, as you will surely learn from the said marquis. |
+| El cardena[l] Aldobrandin está en la cama con callentura continua y muy pe[l]ig[r]oso, creo yo de pena y de congo[x]a de las cosas pasa[d]as. Él suplica a *Jusepe* de perdonarle si no le a podi[do] dar entera y particular cuenta de todo lo s[u]cedid[o], pues su grave enfermedad lo a estorbad[o], y que no dexó siempre de asegur[a]r *Jusepe* *quan* deseos[o] es de ser[v]irle, como no sea estorbado ni engañado, como él presupone de sus min[i]stros. La [p]rudencia de V. M. es tal que mira[r]á por el bien general de la cristiandad y particular de su servicio y reynos y de todos sus criados. | Cardinal Aldobrandino is in bed with a continuous fever and in great danger, I believe from grief and distress over what has happened. He begs *Jusepe* to forgive him if he has not been able to give a full and detailed account of all that took place, since his grave illness prevented it, and [says] that he never ceased to assure *Jusepe* *how* eager he is to serve him, provided he is not hindered or deceived, as he supposes of his ministers. Your Majesty's prudence is such that it will look to the general good of Christendom and to the particular good of your service and kingdoms and of all your servants. |
+| *[En claro: no queriendo detener más este correo, solo diré que]* en los ya propuestos a *Jusepe*, creaturas de Aldobrandino, abrá facili[d]ad en hacer uno dellos, si los cardenales sus vasallos y afecionados l[e] ayudaran en ello; si el c[a]rdenal Gimnasio, *a cuenta* (¿que?) a pasado por aquí y fue nuncio, fuese confidente, q(ue) creo que a Aldobrandino vendrá más en él que en ninguno. | *[In clear: Not wishing to hold this courier any longer, I shall only say that]* among those already put forward to *Jusepe*, creatures of Aldobrandino, it will be easy to make one of them pope, if the cardinals who are his vassals and supporters helped him in it, and if Cardinal Ginnasi, *who* (?) has passed through here and was nuncio, were trusted; for I believe Aldobrandino will agree to him sooner than to anyone. |
+| Y si *Jusepe* será servido embiar aun los cardenales que qued‖an en España, *aumenta* (que) son d[e] mucha ca[b]eça, prudencia, y tienen hacienda que gastar, no sería que de grandíssimo servicio a *Jusepe*; pues vemos *aumenta* (que) *azer* (¿el rey de Francia?) no a dexado solo que Gondi, que es tan viejo que no se puede menear de una silla. | And if *Jusepe* is pleased to send also the cardinals who remain ‖ in Spain, *who* are men of great judgement and prudence and have wealth to spend, it could only be of the greatest service to *Jusepe*; for we see *that* *azer* (the king of France?) has left behind only Gondi, who is so old that he cannot stir from a chair. |
+| Y los de Ytalia tienen entre ellos tantos inter[e]ses y faciones, *aumenta* (que), si no son de los Alemanes y Oria, *ple* (?), pienso que ay poco *aumenta* (que) fiar. Y por eso que[r]ía yo *aumenta* (que) fuessen tantos los criado[s] de *Jusepe*, que de sí solos hiciesen una pa[r]te tan gall[a]rda, *aumenta* (que), añadiéndose a ellos los que tien[e]n obl[i]gación di eser parciales suyos, o los mal contentos de otras faciones, pudiesen escluir, y ayudar a los que pareciese mejor y fuese de gusto de *Jusepe*. | And those of Italy have so many interests and factions among them *that*, unless they belong to the Germans and Oria, *ple* (?), I think there is little *that* one can trust. And so I would wish *that* the servants of *Jusepe* were so many that by themselves they made up a party so gallant *that*, joined by those who are bound to be his partisans, or by the malcontents of other factions, they could exclude, and could help those who seemed best and were to *Jusepe*'s liking. |
 | **Sin cifra.** Al principio, sin cifra, la carta dice que el correo lo despacha el marqués de Villena y habla de la peligrosa enfermedad del papa. Al final, también sin cifra, el duque pide perdón por hablar de esta materia, tan contraria a su profesión, y dice que solo le mueve el celo de servir al rey. Fecha: «en Ribol a 28 de abril 1607». | **In clear.** At the beginning, in clear, the letter says that the courier is sent by the Marquis of Villena and speaks of the pope's dangerous illness. At the end, also in clear, the duke asks pardon for speaking on this matter, so alien to his profession, and says he is moved only by zeal to serve the king. Date: “at Ribol, 28 April 1607”. |
 
 <!-- /texto -->
 
-Con las dudas y quién es quién: [lectura en español](lectura_carta_saboya_1607.md) · [en inglés](lectura_carta_saboya_1607.en.md). Renglón a renglón, con lo que corregimos en cada signo: [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt).
+Con las dudas y quién es quién: [lectura en español](lectura_carta_saboya_1607.md) · [en inglés](lectura_carta_saboya_1607.en.md). Renglón a renglón, con lo que corregimos en cada signo: [`resultados/edicion_v3.txt`](resultados/edicion_v3.txt).
 
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
-**Qué sistema es.** Una **sustitución de letras con homófonos**: cada letra se escribe con un signo, y varias con dos o más signos distintos, para que no se note cuánto se repiten. Las palabras van seguidas, sin separar. Una raya encima parece doblar la letra (ll, ss, nn). Dos signos valen dos letras: el 5 es «e» o «p», y el 4, «e» o «h»; se sabe cuál por la palabra. Entre los signos hay **palabras convenidas**, escritas en claro, que valen otra cosa.
+**Qué sistema es.** Una **sustitución de letras con homófonos**: cada letra se escribe con un signo, y varias con dos o más signos distintos, para que no se note cuánto se repiten. Las palabras van seguidas, sin separar. Una raya encima parece doblar la letra (ll, ss, nn). Cuatro signos valen más de una letra: el 5 es «e» o «p»; el 4, «e» o «h»; la Ω, «s», «x» o «j»; y la cruz, «d» y, al final de la carta, «g». Se sabe cuál por la palabra. Entre los signos hay **palabras convenidas**, escritas en claro, que valen otra cosa.
 
-**Cuál es la clave.** No la hemos encontrado escrita: está **reconstruida** con el propio texto. Las letras x, j, z y ç no tienen signo propio que hayamos visto.
+**Cuál es la clave.** No la hemos encontrado escrita: está **reconstruida** con el propio texto. Las letras z y ç no tienen signo propio que hayamos visto; la x y la j se escriben con el de la s.
 
 | Letra | Se escribe | Veces |
 |:---:|:---|:---:|
-| **a** | una x con rasgo (ж); un rombo con rabo (◊); una s de trazo doble (§) | 155 |
+| **a** | una x con rasgo (ж); un rombo con rabo (◊); una s de trazo doble (§) | 158 |
 | **b** | una Λ | 10 |
 | **c** | un 8 | 53 |
 | **d** | una cruz | 83 |
 | **e** | un 5 (una s larga y fina); un triángulo; un 4 | 191 |
 | **f** | una ℘ | 14 |
-| **g** | un 3 | 14 |
-| **h** | un 4 | 10 |
-| **i** | una n con el primer palo largo; una v; un 6 dudoso | 105 |
-| **l** | un ♀; un círculo con rabo* | 54 |
-| **ll** | un ♀ con raya | 6 |
+| **g** | un 3; una cruz* | 17 |
+| **h** | un 4 | 9 |
+| **i** | una n con el primer palo largo; una v; un 6 dudoso | 107 |
+| **j** | una Ω* | 2 |
+| **l** | un ♀; un círculo con rabo* | 52 |
+| **ll** | un ♀ con raya | 8 |
 | **m** | un > | 24 |
-| **n** | un círculo con cruz (♂); un círculo abierto con raya larga* | 106 |
+| **n** | un círculo con cruz (♂); un círculo abierto con raya larga* | 107 |
 | **nn** | un círculo con cruz y raya encima* | 1 |
-| **o** | «14»; una ⊐ | 129 |
+| **o** | «14»; una ⊐ | 130 |
 | **p** | un 5 (una s larga y fina) | 32 |
 | **q** | una x con anillo encima | 21 |
-| **r** | una almohadilla (#); una y | 79 |
-| **s** | una Ω | 116 |
-| **ss** | una Ω con raya | 6 |
+| **r** | una almohadilla (#); una y | 82 |
+| **s** | una Ω | 115 |
+| **ss** | una Ω con raya | 7 |
 | **t** | dos rayas entre puntos (·//·); una horquilla con dos patas* | 44 |
-| **u** | un 6; una almohadilla de dos palos (ᵗᵗ); un 6 dudoso | 68 |
+| **u** | un 6; una almohadilla de dos palos (ᵗᵗ); un 6 dudoso | 71 |
+| **x** | una Ω* | 2 |
 
-Se cuentan los dos folios, según el texto único de las dos copias: 1367 signos. En 46 el signo no da la letra que pide la palabra, y otros faltan: son los corchetes de la lectura. Con asterisco, signos con uno, dos o tres usos: su valor es inferido.
+Se cuentan los dos folios, según el texto único, en su versión 4: 1366 signos. En 26 el signo no da la letra que pide la palabra, y otros faltan: son los corchetes de la lectura. Con asterisco, valores con uno, dos o tres usos: son inferidos.
 
 **Las palabras convenidas**
 
@@ -154,6 +156,36 @@ Se cuentan los dos folios, según el texto único de las dos copias: 1367 signos
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
 
 ---
+
+### Los huecos, mirados otra vez en la foto: doce signos cambian · 30 de diciembre de 2026
+
+![Seis palabras de la cifra con la letra de cada signo debajo; en rojo, el signo que ha cambiado: que, mucha, vemos, pues su, perdonarle y gallarda](docs/img/huecos.jpg)
+
+*En rojo, el signo que ha cambiado; en gris, las letras que ya daba la clave. El punto de «gall·rda» es un borrón. Foto: Biblioteca Nacional de España, Mss/1492, CC BY 4.0; recortada, ampliada y con las letras añadidas.*
+
+**En una frase:** se han vuelto a mirar en la foto los sitios que iban entre corchetes, y ahora el **84,3 % de las letras** está en palabras sin nada corregido (antes, el 79,5 %).
+
+- **Cómo.** Cuatro lectores nuevos (sesiones de IA) miraron recortes sin conocer la clave, la lectura ni lo que esperábamos. Dos dijeron qué forma tienen 443 signos: coincidieron en 438. Otros dos buscaron signos de más o de menos en 75 trozos, 24 de ellos elegidos al azar. Un signo solo cambia si los dos lectores dicen lo mismo. Las reglas y cuatro previsiones se guardaron antes ([`analisis/protocolo_texto_unico.md`](analisis/protocolo_texto_unico.md)).
+- **Qué cambia.** Doce signos. Gracias a ellos se leen ya enteras *que*, *Aldobrandin*, *perdonarle*, *pues*, *mucha* y *vemos*. Eran errores de nuestras copias, no del cronista.
+- **Dos valores nuevos en la clave.** La Ω vale también «x» y «j» (*dexo*, *dexado*, *viejo*, *mejor*; no en *congoxa*). La cruz vale también «g», solo al final de la carta (*gallarda*, *obligación*, *gusto*). Por azar saldría 2 veces de cada 1.000 y 5 de cada 1.000. En la medida del día 29 la «j» no salió la primera para la Ω: queda dicho.
+- **Formas italianas.** Donde la cifra dice «di», «dal» y «di eser», ya no lo corregimos. El duque hablaba italiano (inferido). Son 11 letras.
+
+| Folio | Palabras limpias | Letras en palabras limpias | Antes | Con los borrones |
+|:---:|:---:|:---:|:---:|:---:|
+| 299r | 188 de 212 | 82,4 % | 78,6 % | 84,1 % |
+| 299v | 106 de 115 | 87,8 % | 81,2 % | 90,7 % |
+| **Los dos** | **294 de 327** | **84,3 %** | **79,5 %** | **86,4 %** |
+
+*«Con los borrones» suma cuatro palabras en las que el signo está borroso y los dos lectores ven posible la letra que pide el sentido: «mirara», «facilidad», «cabeça» y «gallarda». Sin los dos valores nuevos de la clave, la cuenta es el 82,5 %.*
+
+| N.º | Previsión, escrita antes de mirar | Resultado |
+|:---:|:---|:---|
+| 9 | En los trozos elegidos al azar cambia como mucho el 3 % de los signos | **Se cumple.** 1 de 192 (0,5 %) |
+| 10 | La Ω de *pues su* lleva raya encima; de las demás, como mucho dos | **Se cumple.** Esa, y ninguna más |
+| 11 | De las cuatro almohadillas que pedían «u», al menos tres son la de dos palos; de las otras, como mucho el 5 % | **Se cumple.** 3 de 4; de las otras 60, ninguna |
+| 12 | El texto queda más cerca del castellano | **Se cumple.** Naturalidad, de −0,938 a −0,929 |
+
+**Lo que no se puede afirmar.** No llega al 95 %, y con esta copia no creemos que llegue: lo que falta son signos que el cronista se saltó, cambió o emborronó. Una regla sobre los bordes de los trozos se corrigió después de ver las respuestas; afectaba a un solo sitio y no cambia ninguna palabra. Los lectores son modelos de Claude, y falta una persona experta.
 
 ### Un solo texto con las dos copias: el segundo folio ya se lee seguido · 29 de diciembre de 2026
 
@@ -220,6 +252,7 @@ Biblioteca Nacional de España, Mss/1492, CC BY 4.0; recortada y contrastada.*
 |:---:|:---|:---|
 | 1 | ¿Lee la clave cerrada el folio apartado? | **Sí, con poca soltura.** Sin valor, 0 de 473 signos; naturalidad, −1,15 (se pedía −1,35; la mejor de 1.000 barajadas, −1,57; el *Quijote*, de −0,93 a −0,71); letras en palabras conocidas, 32 % (se pedía 30 %; la mejor barajada, 17 %) |
 | 2 | ¿Qué cambia con un texto único de las dos copias? Ocho previsiones | **La carta se lee casi entera.** Seis se cumplen; la 6 y la 7, solo en parte. Es edición, no texto apartado ([detalle](#un-solo-texto-con-las-dos-copias-el-segundo-folio-ya-se-lee-seguido--29-de-diciembre-de-2026)) |
+| 3 | ¿Son del cronista o nuestros los errores que quedaban? Cuatro previsiones más | **Doce eran nuestros.** Se cumplen las cuatro. El 84,3 % de las letras está en palabras sin corregir ([detalle](#los-huecos-mirados-otra-vez-en-la-foto-doce-signos-cambian--30-de-diciembre-de-2026)) |
 
 La naturalidad mide cuánto se parecen las secuencias de letras a las del castellano del *Quijote*: cuanto más cerca de 0, más castellano. No se puede comparar con la de los otros proyectos.
 
@@ -232,7 +265,7 @@ La naturalidad mide cuánto se parecen las secuencias de letras a las del castel
 ## Límites
 
 - Dos transcripciones independientes (coinciden en el 91 % de los signos), las dos hechas por sesiones de IA: falta un lector humano. Los signos son pequeños y se parecen. El texto único y la lectura también son de modelos de Claude.
-- El 5 y el 4 valen dos letras cada uno. Eso da margen para elegir: la elección la decide la palabra, no el signo.
+- El 5, el 4, la Ω y la cruz valen más de una letra. Eso da margen para elegir: la elección la decide la palabra, no el signo.
 - La primera comprobación no fue a ciegas: quien copió el folio apartado ya conocía la clave. Se repitió con una copia hecha a ciegas y sale mejor (42,8 % frente a 32,3 %).
 - Es la copia de un cronista, no el original.
 - La predicción se guardó en el historial antes que el resultado, pero ese historial se hizo en el ordenador del autor.
@@ -244,10 +277,12 @@ La naturalidad mide cuánto se parecen las secuencias de letras a las del castel
 | [`lectura_carta_saboya_1607.md`](lectura_carta_saboya_1607.md) | **Lectura**, con dudas y notas |
 | [`lectura_carta_saboya_1607.en.md`](lectura_carta_saboya_1607.en.md) | La misma lectura, en inglés |
 | [`informe_carta_saboya_1607.md`](informe_carta_saboya_1607.md) | Registro de trabajo: pruebas y decisiones |
-| [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | La lectura renglón a renglón, con las letras corregidas entre corchetes, y las cuentas |
-| [`resultados/edicion_v2_correcciones.tsv`](resultados/edicion_v2_correcciones.tsv) | Cada corrección: signo, valor y lo que leemos |
-| [`resultados/transcripcion_v3_unica.txt`](resultados/transcripcion_v3_unica.txt) | El texto único de los dos folios, signo a signo |
-| [`analisis/tabla_1607_v2.py`](analisis/tabla_1607_v2.py) | La clave corregida, con el motivo de cada cambio |
+| [`resultados/edicion_v3.txt`](resultados/edicion_v3.txt) | La lectura renglón a renglón, con las letras corregidas entre corchetes |
+| [`resultados/edicion_v3_cuentas.json`](resultados/edicion_v3_cuentas.json) | Las cuentas de palabras y letras, por folio, con la clave de ahora y con la anterior |
+| [`resultados/edicion_v3_correcciones.tsv`](resultados/edicion_v3_correcciones.tsv) | Cada corrección: signo, valor y lo que leemos |
+| [`resultados/transcripcion_v4_unica.txt`](resultados/transcripcion_v4_unica.txt) | El texto único de los dos folios, signo a signo |
+| [`resultados/juicio_huecos_decisiones.tsv`](resultados/juicio_huecos_decisiones.tsv) | Qué dijeron los lectores en cada sitio dudoso y qué se decidió |
+| [`analisis/tabla_1607_v3.py`](analisis/tabla_1607_v3.py) | La clave corregida, con el motivo de cada cambio |
 | [`resultados/edicion_v1.txt`](resultados/edicion_v1.txt) | Lo que daba la primera clave, renglón a renglón |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | Los signos del folio 299r |
 | [`resultados/transcripcion_v1_reserva.txt`](resultados/transcripcion_v1_reserva.txt) | Los signos del folio 299v |
@@ -264,6 +299,9 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/tabla_1607.py resultados/transcripcion_v1_trabajo.txt
 python3 -I analisis/prueba_reserva.py . comprobar
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/edicion_v3.py .
+python3 -I analisis/texto_unico_v4.py .
+python3 -I analisis/medir_valores_que_faltaban.py .
 python3 -I analisis/edicion_v2.py .
 python3 -I analisis/medir_texto_unico.py . despues
 python3 -I analisis/medir_letras_que_faltan.py .
@@ -272,7 +310,7 @@ python3 -I analisis/comparar_copias_v1.py .
 python3 -I analisis/prueba_reserva_ciega.py .
 ```
 
-La primera orden compara huellas; la segunda lee el folio de trabajo; la tercera repite la prueba 1 (necesita el *Quijote*); la cuarta coteja la lectura con la clave y escribe estas páginas. Las cuatro siguientes hacen la edición y las medidas del texto único (necesitan el *Quijote*). Las dos últimas comparan la copia a ciegas con la primera y repiten la prueba 1 con ella. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda lee el folio de trabajo; la tercera repite la prueba 1 (necesita el *Quijote*); la cuarta coteja la lectura con la clave y escribe estas páginas. Las tres siguientes hacen la edición de ahora, el texto con los doce cambios (necesita el *Quijote*) y la medida de los valores nuevos. Las otras cuatro repiten la edición y las medidas del día 29 (necesitan el *Quijote*). Las dos últimas comparan la copia a ciegas con la primera y repiten la prueba 1 con ella. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

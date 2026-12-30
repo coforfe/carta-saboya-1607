@@ -69,6 +69,20 @@ de la clave difería en seis sitios; se adoptaron tres de los suyos (r06, y dos 
 **Comprobación externa.** Pastor, *Historia de los papas* (edición inglesa en línea, vista el 2026-12-29): en la primavera de 1605 Gondi y Carlos de Lorena estaban en Francia; Colonna, Guevara, Sandoval, Zapata y Ginnasi, en España; Aldobrandini proponía
 a Ginnasi a los españoles. No se usó para la lectura: se buscó después (aunque un modelo de lenguaje puede conocer esa historia).
 
+### Repaso de los huecos (2026-12-30; edición, con cuatro previsiones escritas antes de mirar)
+
+- **Scripts:** `analisis/juicio_huecos.py`, `texto_unico_v4.py`, `medir_valores_que_faltaban.py`, `tabla_1607_v3.py`, `edicion_v3.py`, `figura_huecos.py`
+- **Orden:** `python3 -I analisis/texto_unico_v4.py .`; `medir_valores_que_faltaban.py .`; `edicion_v3.py .`; `generar_textos.py .`
+- **Resultados:** `resultados/juicio_huecos_*`, `transcripcion_v4_unica.txt`, `medida_valores_que_faltaban.json`, `edicion_v3.txt`, `edicion_v3_correcciones.tsv`, `edicion_v3_cuentas.json`
+- **Previsiones:** `analisis/protocolo_texto_unico.md`, sexto añadido (commits 7d761f4 y 52404aa, anteriores a las respuestas)
+
+**Resultado.** Se cumplen las previsiones 9 a 12. Doce signos cambian: r03 (dos), r05, r07, r08, r10, r12, r13, r24, v01, v03 y v10. La Ω vale también x/j (4 de 5 palabras, p = 0,0018) y la cruz, g (3 de 3, p = 0,0045).
+
+**Lectura.** Dan la letra que pide la palabra 868 de 891 signos del f. 299r y 469 de 475 del f. 299v. En palabras limpias: 745 de 904 letras (82,4 %) y 426 de 485 (87,8 %); en total, 1.171 de 1.389 (84,3 %) y 294 de 327 palabras (89,9 %).
+Con la clave v2 serían 1.146 (82,5 %). Con los cuatro borrones, 1.200 (86,4 %). Las formas italianas (di, dal, di eser) son 11 letras. Una palabra con un signo de sobra dentro no cuenta como limpia.
+
+**Límite.** Dos cosas se añadieron después de abrir las respuestas (los bordes de los trozos y las cuatro palabras con borrón, que se cuentan aparte). Los valores x/j y g salieron de leer la carta. Cuatro lectores, todos modelos de Claude.
+
 ## Decisiones
 
 - Las palabras en claro intercaladas se dejan fuera del cálculo y se ponen en cursiva en la lectura.
@@ -77,6 +91,6 @@ a Ginnasi a los españoles. No se usó para la lectura: se buscó después (aunq
 ## Pendiente
 
 - Revisión por una persona experta.
-- Una lectura humana de los signos dudosos. La segunda copia a ciegas (2026-12-28) y el texto único (2026-12-29) ya están hechos.
+- Una lectura humana de los signos dudosos. La segunda copia a ciegas (2026-12-28) el texto único (2026-12-29) y el repaso de los huecos (2026-12-30) ya están hechos.
 - Explicar *ple*, el trozo de r02-r03 y el signo suelto al final de r18.
 - Comparar con la cifra de Saboya de 1606 (Tomokiyo, *Cryptiana*).
