@@ -116,3 +116,7 @@ La medida del cuarto añadido no apoyó Ω = j (quedó cuarta): se dirá al lado
 
 **4. Lectura literal.** Donde la clave da una forma que existe tal cual, se deja y no se corrige: abreviaturas («dcho», «q») e italianismos («di», «dal», «di eser»). El duque y su secretaría escribían también en italiano.
 Es una decisión de edición (inferido), y se cuenta aparte cuántas letras ganan con ella. Desde ahora una palabra con un signo de sobra **no** cuenta como limpia (en la v2 sí contaba).
+
+**Precisiones, antes de abrir las respuestas.** (a) Si la pareja de las formas pide un cambio y los dos lectores de las ventanas ven el signo que ya había (o al revés), no se cambia. (b) En los extremos de una ventana no se admiten signos añadidos.
+(c) «?» y «*» no deciden nada: si los dos lectores ponen «*» en el mismo sitio, el signo pasa a «?». (d) La raya encima (`^`) convierte Ω, ♀ y el círculo en sus dobles. (e) Naturalidad de la previsión 12: con la clave v2, eligiendo en cada signo de dos valores
+la letra que mejor queda, igual antes y después (`analisis/texto_unico_v4.py`).
