@@ -90,3 +90,29 @@ Todos los lectores son sesiones del mismo tipo de programa. La foto tiene unos 2
   La refuta que «que» no sea la primera. En r22 («acuenta», escrita distinta) se mide aparte y no cuenta.
 - **Controles.** Positivo: seis huecos al azar del *Quijote* donde sí había «que». Negativo: seis huecos donde había otra palabra; se cuenta cuántas veces sale «que» por error.
 - **Aviso.** La idea es anterior a la medida; las palabras vecinas salen de nuestra lectura.
+
+## Sexto añadido: repaso de los huecos (2026-12-30; escrito antes de preguntar a nadie, pero después de mirar los huecos)
+
+**Qué se quiere.** La lectura v2 tiene 62 sitios que no casan con la clave. Se quiere saber cuáles son nuestros (signo mal copiado, valor que faltaba en la clave) y cuáles están en el papel.
+**Aviso.** Quien escribe estas reglas ha mirado antes los 62 sitios en la foto, sabiendo lo que pide el sentido. Por eso no decide: deciden lectores nuevos, que no ven la lectura, la clave ni las copias.
+
+**1. Por la forma, todos los signos de cada pareja** (no solo los que leen mal). Dos lectores (5 y 6), cada uno con su sorteo:
+- `#` y `t`: ¿cuál de las dos formas es? · Ω y ♀: ¿lleva una raya encima? · `5` e `y`: ¿cuál de las dos es?
+
+**2. Ventanas.** Otros dos lectores (7 y 8) copian con la cartilla numerada 75 ventanas de 5 a 11 signos: 51 con un hueco y, mezcladas, 24 ventanas al azar sin ninguno (semilla 20360200).
+
+**Regla.** El texto único cambia en un sitio solo si los dos lectores ven lo mismo y es distinto de lo que había. Con uno solo, queda como estaba. La regla vale igual en las ventanas al azar y aunque estropee la lectura.
+Texto nuevo: `transcripcion_v4_unica.txt`. La v3 no se toca.
+
+**Previsiones**
+- **9.** En las ventanas al azar los dos lectores juntos cambian como mucho el 3 % de los signos. Si cambian más, las correcciones de los huecos tampoco valen.
+- **10.** La Ω del r12 («pues su») lleva raya, o sea «ss»; fuera de las que ya la tenían, como mucho otras dos.
+- **11.** De las cuatro `#` que deberían ser «u/v» (r05, r14, v01, v03), al menos tres se ven como `t`; de las otras, como mucho el 5 %.
+- **12.** El conjunto de los cambios acerca la carta al castellano: con la misma clave v2, la naturalidad de los dos folios sube.
+
+**3. Valores que faltaban.** Se miran las palabras que piden una letra que la clave no da en ese sitio. Si los fallos fueran descuidos sueltos, los signos serían variados. Se calcula la probabilidad de que coincidan tanto por azar,
+con la frecuencia de cada signo: para la «x/j» (*dexo, dexado, viejo, mejor, congoxa*: cuatro de cinco con Ω) y para la «g» (*gallarda, obligación, gusto*: tres de tres con `+`). Se admite el valor si es menor de 0,01.
+La medida del cuarto añadido no apoyó Ω = j (quedó cuarta): se dirá al lado.
+
+**4. Lectura literal.** Donde la clave da una forma que existe tal cual, se deja y no se corrige: abreviaturas («dcho», «q») e italianismos («di», «dal», «di eser»). El duque y su secretaría escribían también en italiano.
+Es una decisión de edición (inferido), y se cuenta aparte cuántas letras ganan con ella. Desde ahora una palabra con un signo de sobra **no** cuenta como limpia (en la v2 sí contaba).
