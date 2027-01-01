@@ -176,6 +176,9 @@ Se cuentan los dos folios, según el texto único, en su versión 4: 1366 signos
 | 299v | 106 de 115 | 87,8 % | 81,2 % | 90,7 % |
 | **Los dos** | **294 de 327** | **84,3 %** | **79,5 %** | **86,4 %** |
 
+**Recuento más estricto.** Cyphersolver cuenta **254 de 327 palabras (77,7 %)**: quita 39 en las que un signo toma su segundo valor (el 4 como *h*, el 5 como *p*…) y un *q(ue)* desarrollado. No conocemos ningún pasaje descifrado en la época que pruebe esos segundos valores, así que es el recuento que vale. La carta sigue contando como leída.
+
+
 *«Con los borrones» suma cuatro palabras en las que el signo está borroso y los dos lectores ven posible la letra que pide el sentido: «mirara», «facilidad», «cabeça» y «gallarda». Sin los dos valores nuevos de la clave, la cuenta es el 82,5 %.*
 
 | N.º | Previsión, escrita antes de mirar | Resultado |

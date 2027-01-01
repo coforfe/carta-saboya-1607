@@ -176,6 +176,9 @@ Both folios are counted, from the single text, version 4: 1366 signs. In 26 the 
 | 299v | 106 of 115 | 87.8% | 81.2% | 90.7% |
 | **Both** | **294 of 327** | **84.3%** | **79.5%** | **86.4%** |
 
+**A stricter count.** Cyphersolver counts **254 of 327 words (77.7%)**: it takes out 39 in which a sign has its second value (4 as *h*, 5 as *p*…) and one *q(ue)* written out. We know of no passage deciphered at the time that proves those second values, so that is the count that holds. The letter still counts as read.
+
+
 *“With the blots” adds four words where the sign is blurred and both readers find possible the letter that the sense needs: “mirara”, “facilidad”, “cabeça” and “gallarda”. Without the two new values of the key, the count is 82.5%.*
 
 | No. | Prediction, written before looking | Result |
